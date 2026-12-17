@@ -15,7 +15,7 @@ My requests:
 [Paste them, with names and private details swapped out]
 ```
 
-## If the Sorting Goes Sideways, Reply With
+## If the Sorting Goes Sideways, Try This
 
 - "Split group 2. Those are two different jobs."
 - "Only count rules I actually typed, not ones you'd suggest."

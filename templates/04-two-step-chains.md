@@ -10,7 +10,8 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 4.
 Read the meeting notes below and extract only clear decisions, action items, and open questions.
 Rules:
 - Stick strictly to what is written below.
-- If no owner or deadline is named for an action item, write "Unassigned".
+- If no owner or deadline is named for an action item, write
+  [Needs confirmation].
 - Do not add background commentary.
 
 Meeting Notes:
@@ -37,7 +38,7 @@ Questions:
 ```
 
 ```text
-Step 2 (Answer): Using only the facts below, write a short, friendly answer to each question on the approved list. Where the facts don't cover a question, write [Needs an answer].
+Step 2 (Answer): Using only the facts below, write a short, friendly answer to each question on the approved list. Where the facts don't cover a question, write [Needs confirmation].
 Facts:
 [Paste]
 ```
@@ -55,7 +56,7 @@ Step 2 (Plan): I have decided to act on these themes: [your picks]. Using only t
 ## When You Need a Third Step
 
 ```text
-Step 1 (Extract): From the material below, list the facts about each option. Copy numbers exactly. Where something is missing, write "Unknown".
+Step 1 (Extract): From the material below, list the facts about each option. Copy numbers exactly. Where something is missing, write [Needs confirmation].
 Material:
 [Paste material]
 
@@ -64,7 +65,7 @@ Step 2 (Compare): Using only the list above, make a table comparing the options 
 Step 3 (Draft): I have chosen [your choice] because [your reason]. Using only the list and table above, write a one-page note for [reader] that explains the choice, names the main trade-off, and lists what is still unknown.
 ```
 
-## If the Chain Goes Sideways, Reply With
+## If the Chain Goes Sideways, Try This
 
 - "Go back to the approved list. You've added an action."
 - "Don't turn maybes into yeses. Keep the wording from my notes."

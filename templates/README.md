@@ -4,6 +4,8 @@ The working files from *AI for Beginners, Vol. 2: Beyond Prompts*.
 
 Open a file, use the copy button on the block you need, and fill in the brackets. Swap private details for labels before you paste anything into an AI tool, and use only the tools your workplace has approved.
 
+Start with [the two pocket cards](00-pocket-cards.md).
+
 | File | What it holds | Chapter |
 |---|---|---|
 | [`01-find-your-repeat-jobs.md`](01-find-your-repeat-jobs.md) | Find Your Repeat Jobs | 1 |

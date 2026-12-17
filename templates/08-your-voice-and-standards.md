@@ -35,7 +35,7 @@ Sample:
 [Paste a piece you're happy with, with private details removed]
 ```
 
-## If the Draft Goes Sideways, Reply With
+## If the Draft Goes Sideways, Try This
 
 - "Closer to my sample. Shorter sentences and no flourish."
 - "You copied a detail from the sample. Take it out."

@@ -23,7 +23,7 @@ Draft:
 Write dates in full, with the day and the month. If my notes say "next week" or "Friday" without a date, mark it [Needs confirmation].
 ```
 
-## If the Draft Goes Sideways, Reply With
+## If the Draft Goes Sideways, Try This
 
 - "Which claims can't you find in my notes?"
 - "Restore every 'might' and 'probably' from the source."

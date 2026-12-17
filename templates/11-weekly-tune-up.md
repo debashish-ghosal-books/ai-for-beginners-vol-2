@@ -33,9 +33,11 @@ MY AI WORKFLOWS
 
 House Standards (paste above any template)
 
+Pocket Cards (before you paste, before you send)
+
 EVERY WEEK
 - Weekly update, tested [date]
-- 1-on-1 agenda, tested [date]
+- Client recap, tested [date]
 
 NOW AND THEN
 - Options comparison
@@ -61,7 +63,7 @@ Template 2:
 [Paste]
 ```
 
-## If the Suggested Rule Goes Sideways, Reply With
+## If the Suggested Rule Goes Sideways, Try This
 
 - "Shorter. One sentence, plain words."
 - "That rule is too broad. Only stop greetings in the weekly update."

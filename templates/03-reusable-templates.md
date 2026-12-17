@@ -15,7 +15,8 @@ Rules:
 - Do not blame other people or companies.
 
 Their message:
-[Paste their message, with names swapped out]
+[Paste their message, with names, order numbers, addresses, and
+signatures swapped out or cut]
 
 Facts I can share:
 [Paste only what you're happy for them to hear]
@@ -42,9 +43,36 @@ Template name:
 Use it when:
 What you need before you start:
 Never paste:
+Test it with:
 Check before sending:
 Last tested on:
 ```
+
+## The Client Recap Gets One Personality
+
+```text
+Role & Goal:
+You are helping a [your role] send a short recap to [client label, e.g.,
+Client A] after a call.
+
+Rules:
+- Use only what's in my notes. Where something is missing, write
+  [Needs confirmation].
+- A thing we discussed is not a thing we agreed. Keep maybes as maybes.
+- No dates, owners, or deadlines that aren't in my notes.
+- Friendly and plain, under [word limit] words, with no opening pleasantries.
+
+Output Structure:
+1. Subject line
+2. What We Agreed
+3. What Happens Next (who and when)
+4. Still Open
+
+My notes:
+[Paste notes, with names and private details swapped out]
+```
+
+> **Use it when** you've just come off a client call. **Never paste** client names, prices, contract terms, or anything shared with you in confidence. **Test it with** notes where one date was only floated. **Check before sending** every date against your calendar, and "What We Agreed" against what was agreed.
 
 ## The Weekly Task-to-Update Template
 
@@ -68,7 +96,7 @@ My Rough Notes:
 [Paste raw notes, bullet fragments, or chat dumps here]
 ```
 
-## If the Draft Goes Sideways, Reply With
+## If the Draft Goes Sideways, Try This
 
 - "Keep my four sections and their names exactly."
 - "You added a next step that isn't in my notes. Take it out."
