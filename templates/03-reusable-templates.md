@@ -1,0 +1,76 @@
+# Reusable Templates and Label Card
+
+From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 3.
+
+## One Prompt Gets a Makeover
+
+```text
+Role & Goal:
+You are helping a [your role] answer a question from a [customer / colleague] about [topic].
+
+Rules:
+- Use only the facts below. If the answer needs something that isn't there, write [Needs confirmation].
+- Sound friendly and calm, and stay under [word limit] words.
+- Do not promise dates, refunds, or discounts that are not in my facts.
+- Do not blame other people or companies.
+
+Their message:
+[Paste their message, with names swapped out]
+
+Facts I can share:
+[Paste only what you're happy for them to hear]
+```
+
+## Three Ways to Say "Don't Guess"
+
+```text
+Flag it in place: If a fact is missing, write [Needs confirmation] right where it belongs.
+```
+
+```text
+List it at the end: Do not fill gaps. Finish with a short list called "Still Missing".
+```
+
+```text
+Ask first: Before drafting, ask me up to three questions about anything missing. Then wait.
+```
+
+## Give It a Label Card
+
+```text
+Template name:
+Use it when:
+What you need before you start:
+Never paste:
+Check before sending:
+Last tested on:
+```
+
+## The Weekly Task-to-Update Template
+
+```text
+Role & Goal:
+You are helping a busy [insert your role, e.g., project coordinator / team lead / content writer] turn rough work notes into a clear, honest update for [insert audience, e.g., my manager / cross-functional peers / clients].
+
+Rules:
+- Use plain, everyday English. Avoid buzzwords and hype.
+- Only state facts that appear in my notes. If something is unclear, mark it as [Needs confirmation].
+- Keep the tone calm, direct, and easy to scan.
+- Do not invent numbers, dates, or commitments.
+
+Output Structure:
+1. Headline Summary (2–3 short sentences max)
+2. Completed This Week (bullet points)
+3. In Progress & Next Steps (bullet points with owner if mentioned)
+4. Blockers or Questions (only if present in notes)
+
+My Rough Notes:
+[Paste raw notes, bullet fragments, or chat dumps here]
+```
+
+## If the Draft Goes Sideways, Reply With
+
+- "Keep my four sections and their names exactly."
+- "You added a next step that isn't in my notes. Take it out."
+- "Shorter. Each bullet on one line."
+- "What else did you need to know? Ask me, don't guess."

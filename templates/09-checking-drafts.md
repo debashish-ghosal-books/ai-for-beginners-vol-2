@@ -1,0 +1,31 @@
+# Checking Drafts
+
+From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 9.
+
+## Ask for a Second Look
+
+```text
+Compare the draft with my notes.
+List every name, date, number, quote, and claim in the draft.
+For each one, copy the line from my notes that supports it, or write "Not in notes".
+Do not rewrite the draft.
+
+Notes:
+[Paste]
+
+Draft:
+[Paste]
+```
+
+## Dates Deserve Extra Love
+
+```text
+Write dates in full, with the day and the month. If my notes say "next week" or "Friday" without a date, mark it [Needs confirmation].
+```
+
+## If the Draft Goes Sideways, Reply With
+
+- "Which claims can't you find in my notes?"
+- "Restore every 'might' and 'probably' from the source."
+- "Show your sum for that total."
+- "Delete anything that's there to sound impressive."
