@@ -22,6 +22,7 @@ The book follows *AI for Beginners, Vol. 1: Just Ask Better*. It shows how to tu
 |---|---|---|
 | [`templates/`](templates/) | Templates and follow-up lines, one file for each chapter, and the 14-day plan | Chapters 1 to 12 |
 | [`checklists/`](checklists/) | The checklist from the end of every chapter | Chapters 1 to 12 |
+| [`harness/`](harness/) | Optional script that runs the templates on made-up notes in Claude Code and checks the replies | Chapters 1 to 11 |
 
 ## About the Author
 

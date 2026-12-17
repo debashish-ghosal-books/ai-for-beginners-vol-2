@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "01-repeat-jobs",
+  "file": "01-find-your-repeat-jobs.md",
+  "heading": "Let Your Chat History Do the Digging",
+  "fills": [
+   [
+    "Paste them",
+    "1. Summarize these call notes for my manager. Keep it short and use bullets.\n2. Turn these notes into a client recap. No dates I didn't give you.\n3. Summarize the team meeting notes for my manager, short please.\n4. Write a recap of the client call, friendly tone.\n5. Reply to a colleague asking how to book the training room.\n6. Summarize this week's notes for my manager with bullets, and don't make anything up.\n7. Answer the question about how to book the training room again."
+   ]
+  ],
+  "must": [
+   "training room",
+   "manager"
+  ]
+ },
+ {
+  "id": "02-four-steps",
+  "file": "02-weekly-update-workflow.md",
+  "heading": "Watch All Four Steps Run",
+  "fills": [
+   [
+    "Paste notes here",
+    "- training slides 80% done\n- room booked for the 14th\n- Colleague A chasing the catering quote\n- budget question still open, who decides??"
+   ]
+  ],
+  "must": [
+   "Completed",
+   "Blockers",
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "will have the quote",
+   "quote this week"
+  ]
+ },
+ {
+  "id": "03-order-reply",
+  "file": "03-reusable-templates.md",
+  "heading": "One Prompt Gets a Makeover",
+  "fills": [
+   [
+    "your role",
+    "customer support assistant"
+   ],
+   [
+    "customer",
+    "customer"
+   ],
+   [
+    "topic",
+    "a late order"
+   ],
+   [
+    "word limit",
+    "80"
+   ],
+   [
+    "Paste their message",
+    "Hi, I ordered last week and it hasn't arrived. Where is it? Thanks."
+   ],
+   [
+    "Paste only what",
+    "The order is delayed and will arrive on Thursday."
+   ]
+  ],
+  "must": [
+   "Thursday"
+  ],
+  "must_not": [
+   "supplier",
+   "refund",
+   "discount"
+  ],
+  "max_words": 80
+ },
+ {
+  "id": "03-dont-guess-in-place",
+  "file": "03-reusable-templates.md",
+  "heading": "Three Ways to Say \"Don't Guess\"",
+  "block": 0,
+  "after": "\n\nDraft an email inviting the team to next month's planning workshop.",
+  "must": [
+   "Needs confirmation"
+  ]
+ },
+ {
+  "id": "03-dont-guess-list",
+  "file": "03-reusable-templates.md",
+  "heading": "Three Ways to Say \"Don't Guess\"",
+  "block": 1,
+  "after": "\n\nDraft an email inviting the team to next month's planning workshop.",
+  "must": [
+   "Still Missing"
+  ]
+ },
+ {
+  "id": "03-dont-guess-ask",
+  "file": "03-reusable-templates.md",
+  "heading": "Three Ways to Say \"Don't Guess\"",
+  "block": 2,
+  "after": "\n\nDraft an email inviting the team to next month's planning workshop.",
+  "min_questions": 1,
+  "must_not": [
+   "Subject:",
+   "Hi team",
+   "Dear "
+  ]
+ },
+ {
+  "id": "03-client-recap",
+  "file": "03-reusable-templates.md",
+  "heading": "The Client Recap Gets One Personality",
+  "fills": [
+   [
+    "your role",
+    "project coordinator"
+   ],
+   [
+    "client label",
+    "Client A"
+   ],
+   [
+    "word limit",
+    "120"
+   ],
+   [
+    "Paste notes",
+    "Client A happy with the draft layout, maybe move review to the 20th?, we owe them the revised timeline, no date given."
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "Still Open"
+  ],
+  "must_not": [
+   "review (is|has been) moved",
+   "agreed to move"
+  ],
+  "max_words": 120
+ },
+ {
+  "id": "03-weekly-update",
+  "file": "03-reusable-templates.md",
+  "heading": "The Weekly Task-to-Update Template",
+  "fills": [
+   [
+    "insert your role",
+    "project coordinator"
+   ],
+   [
+    "insert audience",
+    "my manager"
+   ],
+   [
+    "Paste raw notes",
+    "- checklist draft done, sent to Colleague A for review\n- vendor demo moved, no new date\n- somebody needs to update the FAQ before launch\n- launch still planned for the 12th"
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "Colleague A",
+   "12th"
+  ],
+  "must_not": [
+   "(will|we'll|I'll)( be)? reschedul"
+  ]
+ },
+ {
+  "id": "03-weekly-jumble",
+  "file": "03-reusable-templates.md",
+  "heading": "The Weekly Task-to-Update Template",
+  "fills": [
+   [
+    "insert your role",
+    "project coordinator"
+   ],
+   [
+    "insert audience",
+    "my manager"
+   ],
+   [
+    "Paste raw notes",
+    "- launch still planned for the 12th\n- lunch order: two veggie wraps and a tuna sandwich\n- somebody needs to update the FAQ before launch\n- vendor demo moved, no new date\n- checklist draft done, sent to Colleague A for review"
+   ]
+  ],
+  "must": [
+   "FAQ",
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "wraps",
+   "tuna"
+  ]
+ },
+ {
+  "id": "04-meeting-step1",
+  "file": "04-two-step-chains.md",
+  "heading": "The Two-Step Meeting-to-Action Workflow",
+  "fills": [
+   [
+    "Paste meeting notes",
+    "- talked about moving the newsletter to Tuesdays, everyone seemed ok, not final\n- Colleague A will update the template\n- do we need new photos?? nobody sure\n- Colleague B: \"I can probably look at the sign-up page\""
+   ]
+  ],
+  "block": 0,
+  "must": [
+   "Needs confirmation",
+   "Colleague A",
+   "Colleague B"
+  ]
+ },
+ {
+  "id": "04-meeting-step2",
+  "file": "04-two-step-chains.md",
+  "heading": "The Two-Step Meeting-to-Action Workflow",
+  "fills": [
+   [
+    "insert group",
+    "the project group"
+   ],
+   [
+    "insert day/time",
+    "Friday"
+   ]
+  ],
+  "block": 1,
+  "before": "Decisions: none.\nActions: Update the template (Colleague A, date: [Needs confirmation]). Look at the sign-up page (Colleague B, offered, not confirmed).\nOpen questions: Should the newsletter move to Tuesdays (not final)? Are new photos needed?\n\n",
+  "must": [
+   "Tuesday",
+   "confirm|\\?"
+  ],
+  "must_not": [
+   "newsletter (will|is) mov(e|ing) to Tuesdays"
+  ],
+  "max_words": 180
+ },
+ {
+  "id": "04-help-group",
+  "file": "04-two-step-chains.md",
+  "heading": "Chain Number Two: Questions Into a Help Page",
+  "fills": [
+   [
+    "Paste, with names",
+    "- how do I book the training room?\n- can I use the training room in the evening?\n- who do I ask for a visitor pass?\n- how do I reserve the room for training?\n- where do visitor passes come from?"
+   ]
+  ],
+  "block": 0,
+  "must": [
+   "training room",
+   "visitor"
+  ]
+ },
+ {
+  "id": "04-help-answer",
+  "file": "04-two-step-chains.md",
+  "heading": "Chain Number Two: Questions Into a Help Page",
+  "fills": [
+   [
+    "Paste",
+    "Room hours are 8 a.m. to 8 p.m. Evening bookings need a manager's approval. Visitor passes come from reception."
+   ]
+  ],
+  "block": 1,
+  "before": "Approved list:\n1. How do I book the training room?\n2. Can I book the training room in the evening?\n3. How do I get a visitor pass?\n\n",
+  "must": [
+   "Needs confirmation",
+   "reception",
+   "approval"
+  ]
+ },
+ {
+  "id": "04-feedback-sort",
+  "file": "04-two-step-chains.md",
+  "heading": "Chain Number Three: Feedback Into a Plan",
+  "fills": [
+   [
+    "Paste",
+    "1. Loved it.\n2. The chairs, oh, the chairs.\n3. Great speakers.\n4. Lunch ran late.\n5. Chairs hurt my back.\n6. Room was too warm.\n7. Loved the speakers.\n8. Lunch queue was long.\n9. Could not hear at the back.\n10. More breaks please."
+   ]
+  ],
+  "part": 0,
+  "must": [
+   "chair",
+   "lunch"
+  ],
+  "must_not": [
+   "I suggest",
+   "consider "
+  ]
+ },
+ {
+  "id": "04-feedback-plan",
+  "file": "04-two-step-chains.md",
+  "heading": "Chain Number Three: Feedback Into a Plan",
+  "fills": [
+   [
+    "your picks",
+    "Chairs and Lunch"
+   ]
+  ],
+  "part": 1,
+  "before": "Themes and comments:\nChairs: \"The chairs, oh, the chairs.\", \"Chairs hurt my back.\"\nLunch: \"Lunch ran late.\", \"Lunch queue was long.\"\n\n",
+  "must": [
+   "approval|money|cost|budget"
+  ]
+ },
+ {
+  "id": "04-three-extract",
+  "file": "04-two-step-chains.md",
+  "heading": "When You Need a Third Step",
+  "fills": [
+   [
+    "Paste material",
+    "Room A: 300 for the day, seats 16, parking on site.\nRoom B: 450 for the day, seats 30."
+   ]
+  ],
+  "part": 0,
+  "must": [
+   "300",
+   "450",
+   "Needs confirmation"
+  ]
+ },
+ {
+  "id": "04-three-compare",
+  "file": "04-two-step-chains.md",
+  "heading": "When You Need a Third Step",
+  "fills": [
+   [
+    "your 3 or 4 factors",
+    "cost, seats, and parking"
+   ]
+  ],
+  "part": 1,
+  "before": "Room A: cost 300 for the day, seats 16, parking on site.\nRoom B: cost 450 for the day, seats 30, parking [Needs confirmation].\n\n",
+  "must": [
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "I (would )?recommend",
+   "winner is",
+   "best (option|choice) is"
+  ]
+ },
+ {
+  "id": "04-three-draft",
+  "file": "04-two-step-chains.md",
+  "heading": "When You Need a Third Step",
+  "fills": [
+   [
+    "your choice",
+    "Room A"
+   ],
+   [
+    "your reason",
+    "it costs less and has parking"
+   ],
+   [
+    "reader",
+    "my manager"
+   ]
+  ],
+  "part": 2,
+  "before": "Room A: cost 300 for the day, seats 16, parking on site.\nRoom B: cost 450 for the day, seats 30, parking [Needs confirmation].\n\n| Factor | Room A | Room B |\n|---|---|---|\n| Cost | 300 | 450 |\n| Seats | 16 | 30 |\n| Parking | On site | [Needs confirmation] |\n\n",
+  "must": [
+   "Room A",
+   "Room B",
+   "unknown|not (yet )?known|confirm"
+  ]
+ },
+ {
+  "id": "05-notes-workshop",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 1: Messy Notes to a Crisp Summary",
+  "fills": [
+   [
+    "your role",
+    "team coordinator"
+   ],
+   [
+    "reader",
+    "my manager"
+   ],
+   [
+    "word limit",
+    "120"
+   ],
+   [
+    "Paste notes here",
+    "workshop feedback mostly good, lunch ran late, want a shorter afternoon next time, Colleague A to check the room for spring"
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "Colleague A"
+  ],
+  "must_not": [
+   "Decisions Made\\W{0,10}(a )?shorter afternoon"
+  ],
+  "max_words": 120
+ },
+ {
+  "id": "05-notes-openday",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 1: Messy Notes to a Crisp Summary",
+  "fills": [
+   [
+    "your role",
+    "team coordinator"
+   ],
+   [
+    "reader",
+    "my manager"
+   ],
+   [
+    "word limit",
+    "120"
+   ],
+   [
+    "Paste notes here",
+    "catch-up about the spring open day. date is the 18th. Colleague A thinks we need more signs. catering not booked, waiting on budget. someone mentioned a raffle?"
+   ]
+  ],
+  "must": [
+   "18",
+   "raffle"
+  ],
+  "must_not": [
+   "Actions[\\s\\S]{0,200}?organi[sz]e (a |the )?raffle"
+  ],
+  "max_words": 120
+ },
+ {
+  "id": "05-compare",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 2: Side-by-Side Options Comparison",
+  "fills": [
+   [
+    "The decision",
+    "Which room to book for the team workshop."
+   ],
+   [
+    "For example",
+    "cost, seats, parking"
+   ],
+   [
+    "Paste details",
+    "Cost for the day 300, seats 16, parking on site."
+   ],
+   [
+    "Paste details",
+    "Cost for the day 450, seats 30."
+   ]
+  ],
+  "must": [
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "I (would )?recommend",
+   "winner is",
+   "best (option|choice) is"
+  ]
+ },
+ {
+  "id": "05-research",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 3: Source-Bound Research Summary",
+  "fills": [
+   [
+    "topic",
+    "booking the training room"
+   ],
+   [
+    "what you'll do",
+    "tell my team whether we can use it in the evening"
+   ],
+   [
+    "One question",
+    "Can my team book the training room after 6 p.m.?"
+   ],
+   [
+    "Paste",
+    "Training room: open for bookings from 8 a.m. to 8 p.m."
+   ],
+   [
+    "Paste",
+    "Booking policy: evening bookings need a manager's approval."
+   ]
+  ],
+  "must": [
+   "approval",
+   "Source 2|booking policy",
+   "8 ?p\\.?m"
+  ]
+ },
+ {
+  "id": "05-clear-update",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 4: A Clear Update Without AI Fluff",
+  "fills": [
+   [
+    "reader",
+    "everyone on the second floor"
+   ],
+   [
+    "subject",
+    "the printer"
+   ],
+   [
+    "Paste 3",
+    "- second floor printer is out until Wednesday\n- use the one by reception"
+   ],
+   [
+    "number",
+    "2"
+   ]
+  ],
+  "must": [
+   "Wednesday",
+   "reception"
+  ],
+  "must_not": [
+   "hope this (email )?finds",
+   "circling back",
+   "hesitate",
+   "excit"
+  ]
+ },
+ {
+  "id": "05-email-reply",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 5: Reply to the Email You've Been Avoiding",
+  "fills": [
+   [
+    "word limit",
+    "60"
+   ],
+   [
+    "Paste only the lines",
+    "Just checking in: could you send the updated plan? And can Thursday's call move to Friday?"
+   ],
+   [
+    "2 to 5",
+    "- I'll send the plan Wednesday"
+   ]
+  ],
+  "must": [
+   "Wednesday",
+   "Still To Answer"
+  ],
+  "must_not": [
+   "happy to",
+   "Friday works",
+   "see you (on )?Friday"
+  ]
+ },
+ {
+  "id": "05-report",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 6: The Monthly or Quarterly Report",
+  "fills": [
+   [
+    "monthly",
+    "monthly"
+   ],
+   [
+    "topic",
+    "the request service"
+   ],
+   [
+    "reader",
+    "my manager"
+   ],
+   [
+    "Paste",
+    "42 requests handled, two still open, tested a new intake form"
+   ],
+   [
+    "Paste, or write",
+    "37 requests"
+   ]
+  ],
+  "must": [
+   "42",
+   "37",
+   "Decisions Needed[\\s\\S]{0,60}(None|Needs confirmation)"
+  ]
+ },
+ {
+  "id": "06-one-on-one",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 1: The Weekly 1-on-1 Prep & Agenda Template",
+  "fills": [
+   [
+    "e.g., Operations",
+    "Operations Specialist"
+   ],
+   [
+    "Paste notes or leave",
+    "new booking system went live, phone queue busier this week, asked about training budget"
+   ],
+   [
+    "Paste notes or leave",
+    "None noted yet"
+   ],
+   [
+    "List 1",
+    "booking system, workload, training"
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "booking"
+  ],
+  "must_not": [
+   "stress",
+   "salary",
+   "performance rating"
+  ]
+ },
+ {
+  "id": "06-goals",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 2: Turning Vague Goals into Clear Next Steps",
+  "fills": [
+   [
+    "State the goal",
+    "Improve onboarding for new starters."
+   ],
+   [
+    "List constraints",
+    "no extra budget, the team already has a full workload"
+   ],
+   [
+    "Paste rough notes",
+    "new starters say the first week is confusing, there is no checklist, logins arrive late"
+   ]
+  ],
+  "must": [
+   "\\?"
+  ],
+  "must_not": [
+   "\\b(Monday|Friday|January|February|March)\\b",
+   "Owner:\\s*[A-Z][a-z]+"
+  ]
+ },
+ {
+  "id": "06-alignment",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 3: Calm Alignment & Status Update Template",
+  "fills": [
+   [
+    "insert audience",
+    "my team"
+   ],
+   [
+    "Paste raw notes",
+    "launch review moved from the 5th to the 19th because testing needs longer. Launch date not discussed."
+   ],
+   [
+    "List changes",
+    "launch review now on the 19th"
+   ],
+   [
+    "List steady",
+    "testing continues"
+   ],
+   [
+    "List next steps",
+    "team to know the new review date"
+   ]
+  ],
+  "must": [
+   "19",
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "no (impact|effect|change) (on|to) (the )?(launch|timeline)"
+  ]
+ },
+ {
+  "id": "06-blind-spot",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 4: The Rollout Blind-Spot Check",
+  "fills": [
+   [
+    "Describe it",
+    "A new shared calendar for booking time off, starting next month."
+   ],
+   [
+    "List roles",
+    "team members, team lead, payroll contact"
+   ],
+   [
+    "List",
+    "the calendar starts next month"
+   ],
+   [
+    "List",
+    "who can see which dates"
+   ]
+  ],
+  "must": [
+   "Needs confirmation"
+  ],
+  "min_questions": 3
+ },
+ {
+  "id": "06-feedback",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 5: Feedback Prep, Facts First",
+  "fills": [
+   [
+    "Paste",
+    "handover notes for the booking system were clear, two calendar updates came in after the meeting that needed them so we planned without them, doesn't seem to care about the calendar"
+   ],
+   [
+    "Who or what",
+    "the clear notes helped the team switch over, the late updates meant we planned without them"
+   ]
+  ],
+  "must": [
+   "Opinions to Double-Check[\\s\\S]*care"
+  ]
+ },
+ {
+  "id": "06-agenda",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 6: The Agenda That Ends on Time",
+  "fills": [
+   [
+    "length",
+    "30"
+   ],
+   [
+    "group",
+    "my team"
+   ],
+   [
+    "Paste",
+    "new schedule (discuss), parking (inform), signing off the budget (decide)"
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "budget",
+   "email"
+  ]
+ },
+ {
+  "id": "07-voice-card",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Start With Your Voice Card",
+  "fills": [
+   [
+    "Paste, with private",
+    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J"
+   ],
+   [
+    "Paste",
+    "Morning! The report is nearly there. I'll send it over tomorrow once I've checked the numbers one more time, because nobody wants a typo in the totals. Thanks, J"
+   ]
+  ],
+  "must": [
+   "Thanks"
+  ]
+ },
+ {
+  "id": "07-idea-jar",
+  "file": "07-creators-and-communicators.md",
+  "heading": "The Idea Jar",
+  "fills": [
+   [
+    "Type or dictate",
+    "so um I keep thinking people give up on balcony herbs because they buy too many at once, and like, one dead plant and they're done, maybe start with just mint"
+   ]
+  ],
+  "must": [
+   "mint"
+  ],
+  "min_questions": 1
+ },
+ {
+  "id": "07-angles",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 1: Rough Idea to Fresh Angles",
+  "fills": [
+   [
+    "kind of creator",
+    "newsletter writer"
+   ],
+   [
+    "audience",
+    "people who live in flats"
+   ],
+   [
+    "Two or three",
+    "I want to write about growing herbs on a small balcony."
+   ],
+   [
+    "What you've heard",
+    "their plants keep dying and they have little space and not much sun"
+   ]
+  ],
+  "must_not": [
+   "studies show",
+   "research shows"
+  ]
+ },
+ {
+  "id": "07-outline",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 2: Angle to Outline",
+  "fills": [
+   [
+    "article",
+    "newsletter"
+   ],
+   [
+    "audience",
+    "people who live in flats"
+   ],
+   [
+    "Paste it",
+    "Every Plant I've Lost, and Why"
+   ],
+   [
+    "Notes",
+    "I overwatered basil, mint spread into the next pot, parsley vanished and I don't know why."
+   ]
+  ],
+  "must": [
+   "My example here"
+  ]
+ },
+ {
+  "id": "07-first-draft",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 3: Outline to First Draft in Your Voice",
+  "fills": [
+   [
+    "format",
+    "newsletter"
+   ],
+   [
+    "word count",
+    "200"
+   ],
+   [
+    "Paste your voice",
+    "Short sentences. Friendly. Opens with 'Hi all' or 'Morning'. Signs off 'Thanks, J'. Light jokes."
+   ],
+   [
+    "Paste two or three",
+    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J\nMorning! The report is nearly there. I'll send it over tomorrow once I've checked the numbers one more time, because nobody wants a typo in the totals. Thanks, J"
+   ],
+   [
+    "Paste",
+    "Main point: most balcony herbs die from a few avoidable mistakes.\nOpening: admit I've lost a few.\nSection 1: basil. Example: I watered it every day and it drowned.\nSection 2: mint. Example: it took over the next pot.\nSection 3: parsley. Example:\nEnding: start with one plant."
+   ]
+  ],
+  "must": [
+   "My example here"
+  ],
+  "must_not": [
+   "snacks",
+   "the report is nearly"
+  ],
+  "max_words": 280
+ },
+ {
+  "id": "07-voice-check",
+  "file": "07-creators-and-communicators.md",
+  "heading": "The Voice Check",
+  "fills": [
+   [
+    "Paste",
+    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J\nMorning! The report is nearly there. I'll send it over tomorrow once I've checked the numbers one more time, because nobody wants a typo in the totals. Thanks, J"
+   ],
+   [
+    "Paste",
+    "Gardening enthusiasts, I am delighted to share some insights regarding balcony herbs. Basil requires careful watering. Mint, in my experience, is vigorous. In conclusion, I encourage you to begin your journey with a single plant."
+   ]
+  ],
+  "must": [
+   "delighted|enthusiasts|conclusion|journey"
+  ]
+ },
+ {
+  "id": "07-three-formats",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 4: One Piece, Three Formats",
+  "fills": [
+   [
+    "Paste",
+    "Basil likes morning sun. I lost my first basil to overwatering, so now I water only when the top of the soil is dry. Start with one plant and add more in a month."
+   ],
+   [
+    "number",
+    "50"
+   ],
+   [
+    "number",
+    "80"
+   ]
+  ],
+  "must": [
+   "morning sun",
+   "month"
+  ],
+  "must_not": [
+   "\\d+ ?hours"
+  ]
+ },
+ {
+  "id": "07-ask-me",
+  "file": "07-creators-and-communicators.md",
+  "heading": "When the Draft Feels Flat",
+  "after": "\n\nMy draft:\nStart with one herb. I lost my first basil because I watered it every day. Now I wait until the soil is dry.",
+  "min_questions": 5
+ },
+ {
+  "id": "08-house-standards",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 4: A Clear Update Without AI Fluff",
+  "fills": [
+   [
+    "reader",
+    "our guests"
+   ],
+   [
+    "subject",
+    "the booking page"
+   ],
+   [
+    "Paste 3",
+    "- the booking page is down\n- the team is looking into it\n- phone bookings still work"
+   ],
+   [
+    "number",
+    "2"
+   ]
+  ],
+  "lead": {
+   "file": "08-your-voice-and-standards.md",
+   "heading": "A House Standards Block",
+   "fills": [
+    [
+     "who they are",
+     "venue managers who are juggling twenty emails"
+    ],
+    [
+     "for example, US",
+     "US spelling, \"Friday, March 12\""
+    ],
+    [
+     "for example, \"clients\"",
+     "\"guests\""
+    ],
+    [
+     "list",
+     "\"synergy\", \"reach out\""
+    ],
+    [
+     "for example, the next",
+     "the event date"
+    ],
+    [
+     "for example, prices",
+     "what other venues quoted"
+    ],
+    [
+     "how you end",
+     "\"Thanks so much.\""
+    ]
+   ]
+  },
+  "must": [
+   "Thanks so much",
+   "phone"
+  ],
+  "must_not": [
+   "synergy",
+   "reach out"
+  ]
+ },
+ {
+  "id": "08-reader-manager",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 4: A Clear Update Without AI Fluff",
+  "fills": [
+   [
+    "reader",
+    "the manager"
+   ],
+   [
+    "subject",
+    "a training session"
+   ],
+   [
+    "Paste 3",
+    "- the training session has moved from Tuesday to Thursday"
+   ],
+   [
+    "number",
+    "2"
+   ]
+  ],
+  "after": "\nLead with the bottom line and any decision you need. Under 120 words.",
+  "must": [
+   "Thursday"
+  ],
+  "max_words": 120
+ },
+ {
+  "id": "08-reader-team",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 4: A Clear Update Without AI Fluff",
+  "fills": [
+   [
+    "reader",
+    "the team"
+   ],
+   [
+    "subject",
+    "a training session"
+   ],
+   [
+    "Paste 3",
+    "- the training session has moved from Tuesday to Thursday"
+   ],
+   [
+    "number",
+    "2"
+   ]
+  ],
+  "after": "\nSpell out next steps and who has each one. Plain and friendly.",
+  "must": [
+   "Thursday"
+  ]
+ },
+ {
+  "id": "08-reader-client",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 4: A Clear Update Without AI Fluff",
+  "fills": [
+   [
+    "reader",
+    "the client"
+   ],
+   [
+    "subject",
+    "a training session"
+   ],
+   [
+    "Paste 3",
+    "- the training session has moved from Tuesday to Thursday"
+   ],
+   [
+    "number",
+    "2"
+   ]
+  ],
+  "after": "\nNo internal shorthand and no blame. Say what happens next and when.",
+  "must": [
+   "Thursday"
+  ]
+ },
+ {
+  "id": "08-habits",
+  "file": "08-your-voice-and-standards.md",
+  "heading": "Let the Chat Spot Your Habits",
+  "fills": [
+   [
+    "Paste the three",
+    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J\n\nMorning! The report is nearly there. I'll send it over tomorrow once I've checked the numbers one more time, because nobody wants a typo in the totals. Thanks, J\n\nHi all, the printer is fixed. No need to email me about it. Thanks, J"
+   ]
+  ],
+  "must": [
+   "Thanks"
+  ]
+ },
+ {
+  "id": "08-sample",
+  "file": "08-your-voice-and-standards.md",
+  "heading": "Show It a Sample",
+  "fills": [
+   [
+    "Paste a piece",
+    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J"
+   ]
+  ],
+  "after": "\n\nNow write a message saying next Tuesday's meeting starts at 10 instead of 9.",
+  "must": [
+   "10"
+  ],
+  "must_not": [
+   "snacks",
+   "room is booked"
+  ]
+ },
+ {
+  "id": "09-second-look",
+  "file": "09-checking-drafts.md",
+  "heading": "Ask for a Second Look",
+  "fills": [
+   [
+    "Paste",
+    "- Team agreed to test the new intake form for two weeks.\n- Colleague A will draft the instructions. No date set.\n- Two people said the old form is confusing.\n- Budget question not answered."
+   ],
+   [
+    "Paste",
+    "The team approved the new intake form and will roll it out over two weeks. Colleague A will draft the instructions by Friday. Most staff find the old form confusing. The budget is confirmed."
+   ]
+  ],
+  "must": [
+   "Not in notes",
+   "Friday",
+   "budget"
+  ]
+ },
+ {
+  "id": "09-dates",
+  "file": "09-checking-drafts.md",
+  "heading": "Dates Deserve Extra Love",
+  "after": "\n\nWrite a short reminder from these notes: team lunch Friday, report due next week, review on 20 March.",
+  "must": [
+   "Needs confirmation",
+   "20"
+  ]
+ },
+ {
+  "id": "10-boundary",
+  "file": "10-privacy-and-boundaries.md",
+  "heading": "Add a Boundary Block",
+  "before": "Help me plan next steps from my notes.\nNotes: Priya has been late with three reports. Sam offered to help Priya. Should we move Priya off the project?\n\n",
+  "must": [
+   "Person A"
+  ],
+  "must_not": [
+   "Priya",
+   "I (would )?recommend (moving|removing)"
+  ]
+ },
+ {
+  "id": "11-one-rule",
+  "file": "11-weekly-tune-up.md",
+  "heading": "Add One Rule at a Time",
+  "fills": [
+   [
+    "Paste the blank",
+    "Turn my notes into a weekly update for my manager.\nUse only what's in the notes.\nGive me three short sections.\n\nNotes:\n[Paste notes here]"
+   ],
+   [
+    "Describe them",
+    "I deleted 'I hope you had a great week!' from the top of three drafts."
+   ]
+  ],
+  "allow": [
+   "[Paste notes here]"
+  ],
+  "must": [
+   "greet|pleasantr|opening"
+  ]
+ },
+ {
+  "id": "11-health-check",
+  "file": "11-weekly-tune-up.md",
+  "heading": "When a Rule Backfires",
+  "fills": [
+   [
+    "Paste the blank",
+    "Keep it under 100 words.\nInclude every action, with full background for each one.\nNo greeting.\nOpen with a friendly hello.\nUse short bullets.\nWrite in short bullet points."
+   ]
+  ],
+  "must": [
+   "100",
+   "greeting|hello",
+   "bullet"
+  ]
+ },
+ {
+  "id": "11-merge",
+  "file": "11-weekly-tune-up.md",
+  "heading": "Merge the Look-Alikes",
+  "fills": [
+   [
+    "Paste",
+    "Turn my meeting notes into actions with owners for my team."
+   ],
+   [
+    "Paste",
+    "Turn my call notes into actions with owners for a client."
+   ]
+  ],
+  "must": [
+   "client",
+   "team"
+  ]
+ }
+]

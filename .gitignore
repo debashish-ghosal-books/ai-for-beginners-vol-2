@@ -27,3 +27,6 @@ build/
 # Local clutter
 .DS_Store
 __pycache__/
+
+# Harness output: model replies stay on your machine
+harness/results/
