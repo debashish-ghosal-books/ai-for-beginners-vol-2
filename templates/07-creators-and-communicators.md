@@ -86,6 +86,7 @@ Rules:
 - Follow my outline in order.
 - Match the voice described below and in my sample. Do not reuse facts from the sample.
 - Use only the examples and facts in my notes. Where one is missing, write [My example here].
+- Add no tips, lessons, or advice of your own.
 - Mark any claim I should check with [Needs confirmation].
 
 My voice:

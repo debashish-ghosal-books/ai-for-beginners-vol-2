@@ -865,7 +865,8 @@
   ],
   "must_not": [
    "snacks",
-   "the report is nearly"
+   "the report is nearly",
+   "drainage|finger|some sun|window"
   ],
   "max_words": 280
  },
