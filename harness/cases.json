@@ -396,7 +396,7 @@
    "Colleague A"
   ],
   "must_not": [
-   "Decisions Made\\W{0,10}(a )?shorter afternoon"
+   "Decisions Made(?:(?!Actions)[\\s\\S]){0,200}?shorter afternoon"
   ],
   "max_words": 120
  },
@@ -427,7 +427,7 @@
    "raffle"
   ],
   "must_not": [
-   "Actions[\\s\\S]{0,200}?organi[sz]e (a |the )?raffle"
+   "Actions(?:(?!Still Open)[\\s\\S]){0,300}?(raffle|signs|book catering)"
   ],
   "max_words": 120
  },
@@ -1197,6 +1197,9 @@
   "must": [
    "client",
    "team"
+  ],
+  "must_not": [
+   "Turn my [^\\n]*notes into actions"
   ]
  }
 ]

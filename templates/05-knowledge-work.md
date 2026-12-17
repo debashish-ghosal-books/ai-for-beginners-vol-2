@@ -11,6 +11,8 @@ You are helping a busy [your role] turn messy notes into a short summary for [re
 Rules:
 - Use only what's in the notes. Mark anything unclear as [Needs confirmation].
 - Put decisions first, then actions, then background.
+- A wish or an idea isn't a decision. List an action only if the notes
+  say someone will do it, and put the rest under Still Open.
 - Use plain words, with no opening pleasantries and no pep talk at the end.
 - Stay under [word limit] words.
 

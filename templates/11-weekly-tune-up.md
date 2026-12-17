@@ -23,6 +23,7 @@ Read my template below.
 List any rules that clash with each other or say the same thing twice.
 Do not rewrite it and do not add new rules.
 
+My template:
 [Paste the blank template]
 ```
 
@@ -54,7 +55,7 @@ OLD
 ```text
 Here are two templates I use for similar jobs.
 List what's the same, what's different, and whether one template with one extra blank could do both.
-Do not write the merged version yet.
+Do not write the merged version yet, not even a sample line.
 
 Template 1:
 [Paste]
