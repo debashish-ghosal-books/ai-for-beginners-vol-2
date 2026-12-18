@@ -48,7 +48,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*.
 - [ ] **Human judgment stays first.** Did I make the decisions, priorities, and feedback calls myself?
 - [ ] **No invented details.** Are all facts, status points, and commitments grounded in what actually happened?
 - [ ] **Respectful, clear tone.** Is the language calm, direct, and free of corporate clichés or blame?
-- [ ] **Privacy protected.** Did I avoid pasting sensitive HR details, private feedback, or confidential team records into external tools?
+- [ ] **Privacy protected.** Did I keep names, HR details, formal reviews, and confidential team records out of the chat?
 - [ ] **Ready for real conversation.** Did I trim or adjust the draft so it fits how I naturally talk and lead?
 
 ## Chapter 7 Checklist: Does It Still Sound Like You?
@@ -88,7 +88,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*.
 - [ ] **Keep winners, drop clutter.** Did I use the templates I expected to, and are any (seasonal ones aside) just collecting dust?
 - [ ] **Fix repeat edits.** If I fixed the same mistake three times this week, did I add a clear rule to the template to prevent it next time?
 - [ ] **Check clarity for others.** Could a teammate or colleague follow this template without asking me what a blank means?
-- [ ] **Back up your best ones.** Are my go-to templates saved in one easy-to-find place I can reach from any device?
+- [ ] **Back up your best ones.** Are my go-to templates saved in one easy-to-find place my workplace allows?
 
 ## Chapter 12 Checklist: Is the Habit Sticking?
 

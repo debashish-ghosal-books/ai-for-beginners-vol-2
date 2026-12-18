@@ -2,7 +2,7 @@
 
 From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 8.
 
-## A House Standards Block
+## Write Your Standards Once
 
 ```text
 House Standards (these apply to everything below):
@@ -13,17 +13,6 @@ House Standards (these apply to everything below):
 - Always include: [for example, the next step and its date]
 - Never include: [for example, prices or internal project names]
 - Sign-off: [how you end a message]
-```
-
-## Let the Chat Spot Your Habits
-
-```text
-Here are three messages I'm happy with, with private details removed.
-List the habits they share: openings, sign-offs, length, words I use, words I seem to avoid.
-Give me no more than eight short lines I can paste into a template.
-Do not comment on the content.
-
-[Paste the three messages]
 ```
 
 ## Show It a Sample

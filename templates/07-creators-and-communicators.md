@@ -17,16 +17,6 @@ Sample 2:
 [Paste]
 ```
 
-## The Idea Jar
-
-```text
-I'm going to ramble about an idea. Don't improve it or add to it.
-Give me back: the idea in one sentence, who might care, and one question I should answer before I write about it.
-
-My ramble:
-[Type or dictate here]
-```
-
 ## Template 1: Rough Idea to Fresh Angles
 
 ```text
@@ -135,6 +125,65 @@ Output Structure:
 ```
 
 > **Use it when** a piece is finished and cleared to share. **Never paste** anything not meant to be public. **Test it with** a piece containing one number, and check every version keeps it right. **Watch for** a new "fact" sneaking into the short post. "Basil likes morning sun" can grow into "basil needs six hours of sun" on the way, and you never said six.
+
+## Template 5: The Regular Newsletter
+
+```text
+Role & Goal:
+You are helping me put together the [weekly / monthly] newsletter for
+[readers].
+
+Rules:
+- Use only the items below. Do not add news, quotes, dates, or links.
+- Lead with the item marked TOP.
+- Give each item a short headline and up to [number] sentences.
+- If an item needs a date, a place, or a link and I haven't given one, write
+  [Needs confirmation].
+- Match the voice described below.
+
+My voice:
+[Paste your voice card]
+
+This issue's items:
+[Paste them, one per line, and mark one TOP]
+
+Output Structure:
+1. Two subject lines for me to choose from
+2. A one-sentence hello
+3. The items, TOP first
+4. One thing readers can do next
+```
+
+> **Use it when** you send the same kind of issue regularly. **Never paste** readers' names or email addresses. **Test it with** an item that has no date. **Watch for** a thrilling event nobody is holding. **Before you send**, click every link yourself.
+
+## Template 6: The Event Invitation
+
+```text
+Role & Goal:
+You are helping me invite [who it's for] to [the event].
+
+Rules:
+- Use only my details. Where what, when, where, cost, or how to reply is
+  missing, write [Needs confirmation].
+- Start the invitation with those five facts as a short list.
+- Say in one plain sentence why someone would enjoy it.
+- No pretend urgency, such as "last chance" or "nearly full", unless I say
+  it's true.
+- Stay under [word limit] words.
+
+Event details:
+[Paste]
+
+My voice:
+[Paste your voice card, or three words that describe it]
+
+Output Structure:
+1. A subject line
+2. The invitation
+3. A two-sentence reminder for the day before
+```
+
+> **Use it when** you run any kind of event more than once. **Never paste** a guest list or anyone's contact details. **Test it with** the time left out. **Watch for** "spaces are filling fast." **Before you send**, check the day really matches the date.
 
 ## When the Draft Feels Flat
 

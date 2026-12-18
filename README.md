@@ -12,7 +12,7 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 
 The book follows *AI for Beginners, Vol. 1: Just Ask Better*. It shows how to turn a request that worked once into a template you fill in and run again, with your rules already written in. It covers a four-step routine, two-step chains with a pause to check, templates for notes, research, status updates, one-on-ones and drafts, fitting them to your own voice, checking for made-up facts, keeping private details out, a weekly tune-up and a 14-day plan. No code is needed, and the templates are written for any AI chat tool.
 
-- Status: Coming February 2027
+- Status: Coming January 18, 2027
 
 <br clear="right">
 

@@ -168,6 +168,123 @@ Output Structure:
 
 > **Use it when** the report is due and your memory has gone on holiday. **Never paste** individual performance, pay, or unpublished financials your tool isn't approved for. **Test it with** one figure left out. **Watch for** percentages and trends you never gave it. **Before you send**, match every number to its record.
 
+## Template 7: The Handover Note
+
+```text
+Role & Goal:
+You are helping me write a handover note so that [who is covering, by role]
+can look after my work from [first day away] to [last day away].
+
+Rules:
+- Use only my notes. Do not add tasks, dates, or contacts.
+- Put anything due while I'm away first, in date order.
+- Put each task in one section only. If it's due while I'm away, leave it out
+  of Ticking Along.
+- Where a task has no next step, no date, or nobody to ask, write
+  [Needs confirmation].
+- Use plain words and short bullets, as if for someone who has never done
+  my job.
+
+My notes:
+[Paste, with names and private details swapped out]
+
+Output Structure:
+1. Due While I'm Away (what, when, who to ask)
+2. Ticking Along (where it stands, what happens next)
+3. If Something Goes Wrong (who to go to)
+4. Can Wait Until I'm Back
+```
+
+> **Use it when** someone's covering for you, even for a day. **Never paste** passwords or access codes, which should be handed over the way your IT team asks. **Test it with** a task that has no contact. **Watch for** a cheerful "all on track" that you never said. **Before you send**, read it as someone who's never met your inbox.
+
+## Template 8: The How-To Page
+
+```text
+Role & Goal:
+You are helping me turn a rough explanation of [the task] into a how-to
+page for [reader, e.g., someone in their first week].
+
+Rules:
+- Use only the steps I describe, in the order they happen.
+- Give each step one action, and start it with a verb.
+- Keep my names for forms, buttons, and places exactly as I say them.
+- If a step seems to be missing or unclear, write [Needs confirmation] in
+  that spot. Do not fill it in.
+
+My explanation:
+[Type it or dictate it here]
+
+Output Structure:
+1. What This Is For (one sentence)
+2. Before You Start
+3. Steps (numbered)
+4. How You Know It Worked
+5. Who to Ask (by role)
+```
+
+> **Use it when** you've explained the same thing twice. **Never paste** door codes, logins, or private phone numbers. **Test it with** one step left out on purpose. **Watch for** a sensible-looking step you never mentioned. **Before you share**, hand it to someone who's never done the job and watch where they pause.
+
+## Template 9: The Complaint Reply
+
+```text
+Role & Goal:
+You are helping me reply to a complaint from a [customer / client / member].
+
+Rules:
+- Start by naming the problem in one plain sentence, so they know I read it.
+- Use only the facts under "What happened". Do not guess at a cause.
+- Offer only what is under "What I can offer". No other refunds, credits,
+  dates, or promises.
+- Do not argue, blame anyone, or tell them how they feel.
+- If they raised something my notes don't cover, list it under "Still To
+  Answer" and leave it out of the reply.
+- Stay under [word limit] words.
+
+Their message:
+[Paste only the lines that matter, with names and contact details removed]
+
+What happened:
+[The facts you've checked]
+
+What I can offer:
+[List, or write "Nothing yet"]
+
+Output Structure:
+1. The reply
+2. Still To Answer
+```
+
+> **Use it when** the facts are clear and the fix is yours to offer. **Never paste** names, order numbers, or contact details. **Test it with** "What I can offer" set to "Nothing yet." **Watch for** a surprise refund. **Before you send**, check that you can do everything it says.
+
+## Template 10: The Friendly Nudge
+
+```text
+Role & Goal:
+You are helping me write a short, friendly reminder to [who, by role].
+
+Rules:
+- Assume they're busy, and don't scold.
+- Make one request, and put it in the first two sentences.
+- Say what it's holding up only if my notes say so.
+- Do not apologize for asking. Do not add threats, deadlines, or favors.
+- End by asking them to tell me if the date won't work.
+- Stay under 70 words.
+
+What I asked for, and when:
+[For example: the logo files, on the 3rd]
+
+What I need, and by when:
+[For example: the same files, by the 10th]
+
+What it's holding up:
+[One line, or "Nothing"]
+
+Output Structure:
+A subject line that names the thing and the date, then the message.
+```
+
+> **Use it when** a polite reminder would move things along. **Never paste** the whole email thread when one line will do. **Test it with** "Nothing" under what it's holding up, and make sure no drama appears. **Watch for** "Sorry to bother you," which tends to creep back in. **Before you send**, check they haven't already replied. It happens to all of us.
+
 ## If the Draft Goes Sideways, Try This
 
 - "Which lines came from my notes, and which did you add?"

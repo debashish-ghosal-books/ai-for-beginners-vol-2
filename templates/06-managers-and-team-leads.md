@@ -30,7 +30,7 @@ Output Structure:
 4. Suggested Wrap-Up (how to confirm next steps at the end)
 ```
 
-> **Use it when** you want a calmer, fairer check-in. **Never paste** names, health, pay, performance, or personal matters. **Test it with** a hunch in your test notes, such as "seems fed up," and make sure it doesn't come back as fact. **Watch for** a question that sounds like an appraisal. **Before the meeting**, cross out anything you wouldn't say to their face.
+> **Use it when** you want a calmer, fairer check-in. **Never paste** names, health, pay, performance ratings, or personal matters. **Test it with** a hunch in your test notes, such as "seems fed up," and make sure it doesn't come back as fact. **Watch for** a question that sounds like an appraisal. **Before the meeting**, cross out anything you wouldn't say to their face.
 
 ## Template 2: Turning Vague Goals into Clear Next Steps
 
@@ -164,6 +164,64 @@ topic that could be an email instead.
 ```
 
 > **Use it when** a meeting has more topics than minutes. **Never paste** anything about individual people. **Test it with** far too many topics. **Watch for** 45 minutes squeezed into a 30-minute slot, so add them up yourself.
+
+## Template 7: A New Starter's First Week
+
+```text
+Role & Goal:
+You are helping a team lead plan the first week for a new [role].
+
+Rules:
+- Use only the tasks, people, and times I list. Do not add policies,
+  systems, or meetings.
+- Put anything that must be ready before Day 1 in its own list.
+- Plan no more than [number] new things a day, and leave breathing room.
+- Where I haven't said who looks after something, write
+  [Needs confirmation].
+
+What they need to do, see, and learn this week (people by role):
+[Paste]
+
+Fixed times:
+[List, or write "None"]
+
+Output Structure:
+1. Before Day 1 (what, and who sorts it)
+2. Day by Day (a table with the day, the plan, and who's with them)
+3. Friday Catch-Up (three open questions to ask them)
+```
+
+> **Use it when** someone's joining, moving teams, or coming back after a long break. **Never paste** their name, home address, or anything from their application. **Test it with** far too much for one week. **Watch for** a made-up "IT induction at 10." **Before Day 1**, check that everyone in the last column knows they're in it.
+
+## Template 8: Slides for the Regular Review
+
+```text
+Role & Goal:
+You are helping me outline slides for our [weekly / monthly / quarterly]
+review with [audience].
+
+Rules:
+- Use only my notes and figures. Copy numbers exactly.
+- Give each slide one message, written as a full sentence in the title.
+- Do not say that something worked, improved, or should happen unless my
+  notes say so.
+- No more than [number] slides, with up to three short bullets each.
+- Where a slide needs a figure or a fact I haven't given, write
+  [Needs confirmation].
+- Make the last slide the decision I need, or say that none is needed.
+
+My notes and figures:
+[Paste]
+
+The decision I need:
+[One sentence, or "None"]
+
+Output Structure:
+For each slide: the title, the bullets, and what to show (a chart, a table,
+a photo, or nothing).
+```
+
+> **Use it when** the same review comes round again. **Never paste** unpublished figures your tool isn't approved for. **Test it with** one number left out. **Watch for** praise your notes never gave, such as "the new form worked well," when all you said was that you tested it. **Before you present**, match every figure to its record.
 
 ## If the Draft Goes Sideways, Try This
 

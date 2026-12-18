@@ -7,6 +7,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 2.
 ```text
 Turn my notes into a weekly update for my manager.
 Use only what's in the notes. Mark anything unclear as [Needs confirmation].
+Completed means finished. Anything partly done goes under In Progress.
 No hype and no long hello.
 Give me three short sections: Completed This Week, In Progress & Next Steps,
 and Blockers or Questions.

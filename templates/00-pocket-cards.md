@@ -5,7 +5,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*.
 ## Card 1: Before You Paste
 
 1. **Swap it.** Have you turned names, account numbers, addresses, and signatures into labels such as [Client A]?
-2. **Cut it.** Have you left out everything about health, pay, performance, HR, and legal matters?
+2. **Cut it.** Have you left out everything about health, pay, HR, legal matters, and formal performance reviews?
 3. **Check the app.** Has your workplace approved this tool for this kind of information?
 4. **Trim it.** Are you pasting only what the job needs?
 

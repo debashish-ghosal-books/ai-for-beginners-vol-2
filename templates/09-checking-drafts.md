@@ -2,7 +2,7 @@
 
 From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 9.
 
-## Ask for a Second Look
+## Three Ways to Check
 
 ```text
 Compare the draft with my notes.
@@ -17,7 +17,7 @@ Draft:
 [Paste]
 ```
 
-## Dates Deserve Extra Love
+## Small Slips With Good Manners
 
 ```text
 Write dates in full, with the day and the month. If my notes say "next week" or "Friday" without a date, mark it [Needs confirmation].

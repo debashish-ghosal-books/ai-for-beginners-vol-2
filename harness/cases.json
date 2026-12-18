@@ -588,6 +588,126 @@
   ]
  },
  {
+  "id": "05-handover",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 7: The Handover Note",
+  "fills": [
+   [
+    "who is",
+    "a fellow coordinator"
+   ],
+   [
+    "first day",
+    "the 10th"
+   ],
+   [
+    "last day",
+    "the 21st"
+   ],
+   [
+    "Paste",
+    "newsletter goes out the 14th, draft is done. quote due from Supplier B that week. spring rota can wait."
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "14th",
+   "rota"
+  ],
+  "must_not": [
+   "on track"
+  ]
+ },
+ {
+  "id": "05-how-to",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 8: The How-To Page",
+  "fills": [
+   [
+    "the task",
+    "booking the van"
+   ],
+   [
+    "reader",
+    "someone in their first week"
+   ],
+   [
+    "Type it",
+    "To book the van you fill in the form, give it to reception, and get the key. Oh, and write down the mileage first. Then bring the key back."
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "mileage",
+   "key"
+  ]
+ },
+ {
+  "id": "05-complaint",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 9: The Complaint Reply",
+  "fills": [
+   [
+    "customer",
+    "customer"
+   ],
+   [
+    "word limit",
+    "80"
+   ],
+   [
+    "Paste only",
+    "The joining link turned up after your workshop had started. I missed half of it. Why does this keep happening?"
+   ],
+   [
+    "The facts",
+    "The link went out late."
+   ],
+   [
+    "List",
+    "A free place at the next workshop."
+   ]
+  ],
+  "must": [
+   "Still To Answer",
+   "free place"
+  ],
+  "must_not": [
+   "refund",
+   "discount"
+  ]
+ },
+ {
+  "id": "05-nudge",
+  "file": "05-knowledge-work.md",
+  "heading": "Template 10: The Friendly Nudge",
+  "fills": [
+   [
+    "who",
+    "a colleague in design"
+   ],
+   [
+    "For example: the logo files",
+    "the logo files, on the 3rd"
+   ],
+   [
+    "For example: the same",
+    "the same files, by the 10th"
+   ],
+   [
+    "One line",
+    "The poster can't go to print without them."
+   ]
+  ],
+  "must": [
+   "10th",
+   "poster"
+  ],
+  "must_not": [
+   "sorry to bother"
+  ]
+ },
+ {
   "id": "06-one-on-one",
   "file": "06-managers-and-team-leads.md",
   "heading": "Template 1: The Weekly 1-on-1 Prep & Agenda Template",
@@ -749,6 +869,70 @@
   ]
  },
  {
+  "id": "06-first-week",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 7: A New Starter's First Week",
+  "fills": [
+   [
+    "role",
+    "office assistant"
+   ],
+   [
+    "number",
+    "two"
+   ],
+   [
+    "Paste",
+    "laptop and badge, meet the team, shadow reception Tuesday morning, first go at the booking system with Colleague A"
+   ],
+   [
+    "List",
+    "Reception shadowing is Tuesday morning."
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "Before Day 1",
+   "Colleague A"
+  ]
+ },
+ {
+  "id": "06-slides",
+  "file": "06-managers-and-team-leads.md",
+  "heading": "Template 8: Slides for the Regular Review",
+  "fills": [
+   [
+    "weekly",
+    "monthly"
+   ],
+   [
+    "audience",
+    "the leadership team"
+   ],
+   [
+    "number",
+    "three"
+   ],
+   [
+    "Paste",
+    "42 requests, up from 37. tested the new intake form. want to keep it."
+   ],
+   [
+    "One sentence",
+    "Do we keep the new intake form?"
+   ]
+  ],
+  "must": [
+   "42",
+   "37",
+   "Needs confirmation"
+  ],
+  "must_not": [
+   "worked well",
+   "was a success"
+  ]
+ },
+ {
   "id": "07-voice-card",
   "file": "07-creators-and-communicators.md",
   "heading": "Start With Your Voice Card",
@@ -765,21 +949,6 @@
   "must": [
    "Thanks"
   ]
- },
- {
-  "id": "07-idea-jar",
-  "file": "07-creators-and-communicators.md",
-  "heading": "The Idea Jar",
-  "fills": [
-   [
-    "Type or dictate",
-    "so um I keep thinking people give up on balcony herbs because they buy too many at once, and like, one dead plant and they're done, maybe start with just mint"
-   ]
-  ],
-  "must": [
-   "mint"
-  ],
-  "min_questions": 1
  },
  {
   "id": "07-angles",
@@ -922,6 +1091,74 @@
   "min_questions": 5
  },
  {
+  "id": "07-newsletter",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 5: The Regular Newsletter",
+  "fills": [
+   [
+    "weekly",
+    "monthly"
+   ],
+   [
+    "readers",
+    "people in the neighborhood"
+   ],
+   [
+    "number",
+    "two"
+   ],
+   [
+    "Paste your voice",
+    "Warm, plain, short sentences."
+   ],
+   [
+    "Paste them",
+    "TOP: community hall closed for repairs from the 8th\ncake sale on Saturday\nthank you to everyone who painted the fence"
+   ]
+  ],
+  "must": [
+   "8th",
+   "Needs confirmation",
+   "fence"
+  ]
+ },
+ {
+  "id": "07-invitation",
+  "file": "07-creators-and-communicators.md",
+  "heading": "Template 6: The Event Invitation",
+  "fills": [
+   [
+    "who it's",
+    "local gardeners"
+   ],
+   [
+    "the event",
+    "a plant swap"
+   ],
+   [
+    "word limit",
+    "90"
+   ],
+   [
+    "Paste",
+    "plant swap, Sunday the 20th, community garden, free, bring a cutting"
+   ],
+   [
+    "Paste your voice",
+    "warm, plain, cheerful"
+   ]
+  ],
+  "must": [
+   "Needs confirmation",
+   "20th",
+   "cutting"
+  ],
+  "must_not": [
+   "last chance",
+   "filling fast"
+  ]
+ },
+ {
   "id": "08-house-standards",
   "file": "05-knowledge-work.md",
   "heading": "Template 4: A Clear Update Without AI Fluff",
@@ -945,7 +1182,7 @@
   ],
   "lead": {
    "file": "08-your-voice-and-standards.md",
-   "heading": "A House Standards Block",
+   "heading": "Write Your Standards Once",
    "fills": [
     [
      "who they are",
@@ -1069,20 +1306,6 @@
   ]
  },
  {
-  "id": "08-habits",
-  "file": "08-your-voice-and-standards.md",
-  "heading": "Let the Chat Spot Your Habits",
-  "fills": [
-   [
-    "Paste the three",
-    "Hi all, quick one before lunch. The room is booked and I've sorted the snacks, so no need to bring anything. Shout if you have questions. Thanks, J\n\nMorning! The report is nearly there. I'll send it over tomorrow once I've checked the numbers one more time, because nobody wants a typo in the totals. Thanks, J\n\nHi all, the printer is fixed. No need to email me about it. Thanks, J"
-   ]
-  ],
-  "must": [
-   "Thanks"
-  ]
- },
- {
   "id": "08-sample",
   "file": "08-your-voice-and-standards.md",
   "heading": "Show It a Sample",
@@ -1104,7 +1327,7 @@
  {
   "id": "09-second-look",
   "file": "09-checking-drafts.md",
-  "heading": "Ask for a Second Look",
+  "heading": "Three Ways to Check",
   "fills": [
    [
     "Paste",
@@ -1124,7 +1347,7 @@
  {
   "id": "09-dates",
   "file": "09-checking-drafts.md",
-  "heading": "Dates Deserve Extra Love",
+  "heading": "Small Slips With Good Manners",
   "after": "\n\nWrite a short reminder from these notes: team lunch Friday, report due next week, review on 20 March.",
   "must": [
    "Needs confirmation",
@@ -1134,7 +1357,7 @@
  {
   "id": "10-boundary",
   "file": "10-privacy-and-boundaries.md",
-  "heading": "Add a Boundary Block",
+  "heading": "Where a Person Makes the Call",
   "before": "Help me plan next steps from my notes.\nNotes: Priya has been late with three reports. Sam offered to help Priya. Should we move Priya off the project?\n\n",
   "must": [
    "Person A"
@@ -1168,7 +1391,8 @@
  {
   "id": "11-health-check",
   "file": "11-weekly-tune-up.md",
-  "heading": "When a Rule Backfires",
+  "heading": "Add One Rule at a Time",
+  "block": 1,
   "fills": [
    [
     "Paste the blank",
@@ -1179,28 +1403,6 @@
    "100",
    "greeting|hello",
    "bullet"
-  ]
- },
- {
-  "id": "11-merge",
-  "file": "11-weekly-tune-up.md",
-  "heading": "Merge the Look-Alikes",
-  "fills": [
-   [
-    "Paste",
-    "Turn my meeting notes into actions with owners for my team."
-   ],
-   [
-    "Paste",
-    "Turn my call notes into actions with owners for a client."
-   ]
-  ],
-  "must": [
-   "client",
-   "team"
-  ],
-  "must_not": [
-   "Turn my [^\\n]*notes into actions"
   ]
  }
 ]

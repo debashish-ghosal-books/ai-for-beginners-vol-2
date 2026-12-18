@@ -16,8 +16,6 @@ Changes I made by hand:
 [Describe them, with no names or private details]
 ```
 
-## When a Rule Backfires
-
 ```text
 Read my template below.
 List any rules that clash with each other or say the same thing twice.
@@ -27,7 +25,7 @@ My template:
 [Paste the blank template]
 ```
 
-## What Goes in the Note
+## Give Your Note a Tidy Layout
 
 ```text
 MY AI WORKFLOWS
@@ -48,20 +46,6 @@ TRYING OUT
 - [new one here]
 
 OLD
-```
-
-## Merge the Look-Alikes
-
-```text
-Here are two templates I use for similar jobs.
-List what's the same, what's different, and whether one template with one extra blank could do both.
-Do not write the merged version yet, not even a sample line.
-
-Template 1:
-[Paste]
-
-Template 2:
-[Paste]
 ```
 
 ## If the Suggested Rule Goes Sideways, Try This

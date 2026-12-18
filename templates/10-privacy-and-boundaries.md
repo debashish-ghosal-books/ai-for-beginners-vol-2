@@ -2,7 +2,7 @@
 
 From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 10.
 
-## Add a Boundary Block
+## Where a Person Makes the Call
 
 ```text
 Boundaries:

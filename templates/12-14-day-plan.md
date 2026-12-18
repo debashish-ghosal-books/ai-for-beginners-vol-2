@@ -7,7 +7,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 12.
 | Day | Do this | Where to look |
 |---|---|---|
 | 1 | Choose the job. Note how long it takes now and what bugs you about it. | Chapter 1 |
-| 2 | Write the template and its label card. | Chapter 3 |
+| 2 | Write the template and its label card, or polish the one you built in Chapter 3. | Chapter 3 |
 | 3 | Test it on old material, names swapped out, and check the draft with Card 2. | Chapter 9 |
 | 4 | Use it for real, with Card 1 before and Card 2 after. | Chapter 10 |
 | 5 | Run your first ten-minute tune-up. | Chapter 11 |

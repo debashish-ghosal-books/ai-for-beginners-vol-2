@@ -88,7 +88,7 @@ Rules:
 
 Output Structure:
 1. Headline Summary (2–3 short sentences max)
-2. Completed This Week (bullet points)
+2. Completed This Week (bullet points, finished things only)
 3. In Progress & Next Steps (bullet points with owner if mentioned)
 4. Blockers or Questions (only if present in notes)
 
