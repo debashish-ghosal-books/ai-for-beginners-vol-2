@@ -8,6 +8,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 9.
 Compare the draft with my notes.
 List every name, date, number, quote, and claim in the draft.
 For each one, copy the line from my notes that supports it, or write "Not in notes".
+If my notes say something different or weaker, write "Doesn't match" and copy the line.
 Do not rewrite the draft.
 
 Notes:

@@ -24,7 +24,7 @@ TEMPLATES = HERE.parent / "templates"
 RESULTS = HERE / "results"  # listed in .gitignore
 
 SYSTEM = "You are a helpful AI chat assistant."
-# Claude Code can tell the model your account email, so mask any address in a reply.
+# A reply may include the signed-in email address, so mask any address in it.
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 # Placeholders that are meant to stay in a prompt.
 KEEP = ("Needs confirmation", "My example here", "Person A", "Person B", "Client A")

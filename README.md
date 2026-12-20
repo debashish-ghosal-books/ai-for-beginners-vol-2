@@ -36,4 +36,4 @@ Debashish Ghosal is a product leader, technologist and technical author with mor
 
 ## License and Copyright
 
-Copyright © 2026 Debashish Ghosal. All rights reserved. You may copy and adapt the files in the `templates` and `checklists` folders for your own use and inside your own organization. Don't republish or sell them. The full terms are in [LICENSE](LICENSE).
+Copyright © 2027 Debashish Ghosal. All rights reserved. You may copy and adapt the files in the `templates` and `checklists` folders for your own use and inside your own organization. Don't republish or sell them. The full terms are in [LICENSE](LICENSE).

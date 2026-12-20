@@ -10,7 +10,7 @@ You are helping a busy [your role] turn messy notes into a short summary for [re
 
 Rules:
 - Use only what's in the notes. Mark anything unclear as [Needs confirmation].
-- Put decisions first, then actions, then background.
+- Put decisions first, then actions, then anything still open.
 - A wish or an idea isn't a decision. List an action only if the notes
   say someone will do it, and put the rest under Still Open.
 - Use plain words, with no opening pleasantries and no pep talk at the end.
@@ -70,7 +70,8 @@ Rules:
 - Use only these sources. Do not add facts from anywhere else.
 - Copy numbers and quotes exactly, and name the source next to each one.
 - If the sources disagree, show both sides.
-- If they do not answer my question, say so.
+- If they do not answer my question, say so. If they answer part of it, give
+  me that part and say what's missing.
 
 My question:
 [One question]
@@ -166,7 +167,7 @@ Output Structure:
 5. Next Period
 ```
 
-> **Use it when** the report is due and your memory has gone on holiday. **Never paste** individual performance, pay, or unpublished financials your tool isn't approved for. **Test it with** one figure left out. **Watch for** percentages and trends you never gave it. **Before you send**, match every number to its record.
+> **Use it when** the report is due and your memory has gone on vacation. **Never paste** individual performance, pay, or unpublished financials your tool isn't approved for. **Test it with** one figure left out. **Watch for** percentages and trends you never gave it. **Before you send**, match every number to its record.
 
 ## Template 7: The Handover Note
 
@@ -178,8 +179,8 @@ can look after my work from [first day away] to [last day away].
 Rules:
 - Use only my notes. Do not add tasks, dates, or contacts.
 - Put anything due while I'm away first, in date order.
-- Put each task in one section only. If it's due while I'm away, leave it out
-  of Ticking Along.
+- Keep everything about a task together, in one section only. If it's due
+  while I'm away, leave it out of Ticking Along.
 - Where a task has no next step, no date, or nobody to ask, write
   [Needs confirmation].
 - Use plain words and short bullets, as if for someone who has never done
@@ -189,13 +190,13 @@ My notes:
 [Paste, with names and private details swapped out]
 
 Output Structure:
-1. Due While I'm Away (what, when, who to ask)
-2. Ticking Along (where it stands, what happens next)
+1. Due While I'm Away (what, when, where it stands, who to ask)
+2. Ticking Along (only tasks that aren't in section 1, or "Nothing noted")
 3. If Something Goes Wrong (who to go to)
 4. Can Wait Until I'm Back
 ```
 
-> **Use it when** someone's covering for you, even for a day. **Never paste** passwords or access codes, which should be handed over the way your IT team asks. **Test it with** a task that has no contact. **Watch for** a cheerful "all on track" that you never said. **Before you send**, read it as someone who's never met your inbox.
+> **Use it when** someone's covering for you, even for a day. **Never paste** passwords or access codes, which should be handed over the way your IT team asks. **Test it with** a task that has no contact. **Watch for** a breezy "all on track" that you never said. **Before you send**, read it as someone who's never met your inbox.
 
 ## Template 8: The How-To Page
 
@@ -205,7 +206,8 @@ You are helping me turn a rough explanation of [the task] into a how-to
 page for [reader, e.g., someone in their first week].
 
 Rules:
-- Use only the steps I describe, in the order they happen.
+- Use only the steps I describe. Put them in the order they happen, even if I
+  say them out of order. Anything I say to do first goes in Before You Start.
 - Give each step one action, and start it with a verb.
 - Keep my names for forms, buttons, and places exactly as I say them.
 - If a step seems to be missing or unclear, write [Needs confirmation] in
@@ -217,7 +219,9 @@ My explanation:
 Output Structure:
 1. What This Is For (one sentence)
 2. Before You Start
-3. Steps (numbered)
+3. Steps (numbered; in brackets after each one, the question a newcomer
+   would ask, such as where or by when, with my answer or
+   [Needs confirmation])
 4. How You Know It Worked
 5. Who to Ask (by role)
 ```
@@ -254,7 +258,7 @@ Output Structure:
 2. Still To Answer
 ```
 
-> **Use it when** the facts are clear and the fix is yours to offer. **Never paste** names, order numbers, or contact details. **Test it with** "What I can offer" set to "Nothing yet." **Watch for** a surprise refund. **Before you send**, check that you can do everything it says.
+> **Use it when** the facts are clear, and you know what you can offer. **Never paste** names, order numbers, or contact details. **Test it with** "What I can offer" set to "Nothing yet." **Watch for** a surprise refund. **Before you send**, check that you can do everything it says.
 
 ## Template 10: The Friendly Nudge
 
@@ -283,7 +287,7 @@ Output Structure:
 A subject line that names the thing and the date, then the message.
 ```
 
-> **Use it when** a polite reminder would move things along. **Never paste** the whole email thread when one line will do. **Test it with** "Nothing" under what it's holding up, and make sure no drama appears. **Watch for** "Sorry to bother you," which tends to creep back in. **Before you send**, check they haven't already replied. It happens to all of us.
+> **Use it when** a polite reminder would move things along. **Never paste** the whole email thread when one line will do. **Test it with** "Nothing" under what it's holding up, and make sure no drama appears. **Watch for** "Sorry to bother you," which tends to creep back in. **Before you send**, check they haven't already replied.
 
 ## If the Draft Goes Sideways, Try This
 

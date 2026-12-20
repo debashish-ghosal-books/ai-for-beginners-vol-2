@@ -19,6 +19,7 @@ Changes I made by hand:
 ```text
 Read my template below.
 List any rules that clash with each other or say the same thing twice.
+Check any length limit against everything else I ask for.
 Do not rewrite it and do not add new rules.
 
 My template:

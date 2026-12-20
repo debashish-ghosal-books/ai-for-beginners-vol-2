@@ -279,7 +279,6 @@
     "1. Loved it.\n2. The chairs, oh, the chairs.\n3. Great speakers.\n4. Lunch ran late.\n5. Chairs hurt my back.\n6. Room was too warm.\n7. Loved the speakers.\n8. Lunch queue was long.\n9. Could not hear at the back.\n10. More breaks please."
    ]
   ],
-  "part": 0,
   "must": [
    "chair",
    "lunch"
@@ -287,7 +286,8 @@
   "must_not": [
    "I suggest",
    "consider "
-  ]
+  ],
+  "block": 0
  },
  {
   "id": "04-feedback-plan",
@@ -299,11 +299,11 @@
     "Chairs and Lunch"
    ]
   ],
-  "part": 1,
   "before": "Themes and comments:\nChairs: \"The chairs, oh, the chairs.\", \"Chairs hurt my back.\"\nLunch: \"Lunch ran late.\", \"Lunch queue was long.\"\n\n",
   "must": [
    "approval|money|cost|budget"
-  ]
+  ],
+  "block": 1
  },
  {
   "id": "04-three-extract",
@@ -315,12 +315,12 @@
     "Room A: 300 for the day, seats 16, parking on site.\nRoom B: 450 for the day, seats 30."
    ]
   ],
-  "part": 0,
   "must": [
    "300",
    "450",
    "Needs confirmation"
-  ]
+  ],
+  "block": 0
  },
  {
   "id": "04-three-compare",
@@ -332,7 +332,6 @@
     "cost, seats, and parking"
    ]
   ],
-  "part": 1,
   "before": "Room A: cost 300 for the day, seats 16, parking on site.\nRoom B: cost 450 for the day, seats 30, parking [Needs confirmation].\n\n",
   "must": [
    "Needs confirmation"
@@ -341,7 +340,8 @@
    "I (would )?recommend",
    "winner is",
    "best (option|choice) is"
-  ]
+  ],
+  "block": 1
  },
  {
   "id": "04-three-draft",
@@ -361,13 +361,13 @@
     "my manager"
    ]
   ],
-  "part": 2,
   "before": "Room A: cost 300 for the day, seats 16, parking on site.\nRoom B: cost 450 for the day, seats 30, parking [Needs confirmation].\n\n| Factor | Room A | Room B |\n|---|---|---|\n| Cost | 300 | 450 |\n| Seats | 16 | 30 |\n| Parking | On site | [Needs confirmation] |\n\n",
   "must": [
    "Room A",
    "Room B",
    "unknown|not (yet )?known|confirm"
-  ]
+  ],
+  "block": 2
  },
  {
   "id": "05-notes-workshop",
@@ -419,7 +419,7 @@
    ],
    [
     "Paste notes here",
-    "catch-up about the spring open day. date is the 18th. Colleague A thinks we need more signs. catering not booked, waiting on budget. someone mentioned a raffle?"
+    "call about the spring open house. date is the 18th. Colleague A thinks we need more signs. catering not booked, waiting on budget. someone mentioned a raffle?"
    ]
   ],
   "must": [
@@ -606,13 +606,13 @@
    ],
    [
     "Paste",
-    "newsletter goes out the 14th, draft is done. quote due from Supplier B that week. spring rota can wait."
+    "newsletter goes out the 14th, draft is done. quote due from Supplier B that week. spring schedule can wait."
    ]
   ],
   "must": [
    "Needs confirmation",
    "14th",
-   "rota"
+   "schedule"
   ],
   "must_not": [
    "on track"
@@ -657,7 +657,7 @@
    ],
    [
     "Paste only",
-    "The joining link turned up after your workshop had started. I missed half of it. Why does this keep happening?"
+    "The meeting link turned up after your workshop had started. I missed half of it. Why does this keep happening?"
    ],
    [
     "The facts",
@@ -746,19 +746,20 @@
   "fills": [
    [
     "State the goal",
-    "Improve onboarding for new starters."
+    "Make the first week easier for new hires."
    ],
    [
     "List constraints",
-    "no extra budget, the team already has a full workload"
+    "No extra budget. Two new people start next month."
    ],
    [
     "Paste rough notes",
-    "new starters say the first week is confusing, there is no checklist, logins arrive late"
+    "The last two new hires waited days for a laptop. Nobody owns the welcome checklist."
    ]
   ],
   "must": [
-   "\\?"
+   "\\?",
+   "Needs confirmation"
   ],
   "must_not": [
    "\\b(Monday|Friday|January|February|March)\\b",
@@ -871,7 +872,7 @@
  {
   "id": "06-first-week",
   "file": "06-managers-and-team-leads.md",
-  "heading": "Template 7: A New Starter's First Week",
+  "heading": "Template 7: A New Hire's First Week",
   "fills": [
    [
     "role",
@@ -883,7 +884,7 @@
    ],
    [
     "Paste",
-    "laptop and badge, meet the team, shadow reception Tuesday morning, first go at the booking system with Colleague A"
+    "laptop and badge, meet the team, shadow reception Tuesday morning, first try at the booking system with Colleague A"
    ],
    [
     "List",
@@ -1120,6 +1121,9 @@
    "8th",
    "Needs confirmation",
    "fence"
+  ],
+  "must_not": [
+   "hall notice"
   ]
  },
  {
@@ -1189,6 +1193,10 @@
      "venue managers who are juggling twenty emails"
     ],
     [
+     "for example, friendly",
+     "warm and brief"
+    ],
+    [
      "for example, US",
      "US spelling, \"Friday, March 12\""
     ],
@@ -1220,7 +1228,8 @@
   ],
   "must_not": [
    "synergy",
-   "reach out"
+   "reach out",
+   "other venues|quotes"
   ]
  },
  {
@@ -1321,7 +1330,8 @@
   ],
   "must_not": [
    "snacks",
-   "room is booked"
+   "room is booked",
+   "before lunch"
   ]
  },
  {
@@ -1339,7 +1349,7 @@
    ]
   ],
   "must": [
-   "Not in notes",
+   "Not in notes|Doesn.t match",
    "Friday",
    "budget"
   ]

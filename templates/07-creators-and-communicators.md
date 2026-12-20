@@ -137,8 +137,8 @@ Rules:
 - Use only the items below. Do not add news, quotes, dates, or links.
 - Lead with the item marked TOP.
 - Give each item a short headline and up to [number] sentences.
-- If an item needs a date, a place, or a link and I haven't given one, write
-  [Needs confirmation].
+- If an item needs a date, a place, or a link and I haven't given one, name
+  what's missing and write [Needs confirmation].
 - Match the voice described below.
 
 My voice:
@@ -151,7 +151,7 @@ Output Structure:
 1. Two subject lines for me to choose from
 2. A one-sentence hello
 3. The items, TOP first
-4. One thing readers can do next
+4. One thing readers can do next, taken from the items above
 ```
 
 > **Use it when** you send the same kind of issue regularly. **Never paste** readers' names or email addresses. **Test it with** an item that has no date. **Watch for** a thrilling event nobody is holding. **Before you send**, click every link yourself.

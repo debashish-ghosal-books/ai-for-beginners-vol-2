@@ -9,7 +9,7 @@ Role & Goal:
 You are helping a [your role] answer a question from a [customer / colleague] about [topic].
 
 Rules:
-- Use only the facts below. If the answer needs something that isn't there, write [Needs confirmation].
+- Use only the facts below. If they asked something the facts don't cover, write [Needs confirmation] in that spot and say nothing more about it.
 - Sound friendly and calm, and stay under [word limit] words.
 - Do not promise dates, refunds, or discounts that are not in my facts.
 - Do not blame other people or companies.
@@ -85,12 +85,13 @@ Rules:
 - Only state facts that appear in my notes. If something is unclear, mark it as [Needs confirmation].
 - Keep the tone calm, direct, and easy to scan.
 - Do not invent numbers, dates, or commitments.
+- Completed means finished. Anything partly done goes under In Progress.
 
 Output Structure:
 1. Headline Summary (2–3 short sentences max)
 2. Completed This Week (bullet points, finished things only)
 3. In Progress & Next Steps (bullet points with owner if mentioned)
-4. Blockers or Questions (only if present in notes)
+4. Blockers or Questions (from my notes, plus a question for each flag)
 
 My Rough Notes:
 [Paste raw notes, bullet fragments, or chat dumps here]

@@ -5,20 +5,22 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 8.
 ## Write Your Standards Once
 
 ```text
-House Standards (these apply to everything below):
+House Standards (these apply to everything below. Follow every line, but
+never mention them in the draft):
 - Reader: [who they are and what they already know]
+- Voice: [for example, friendly, short sentences, no slang]
 - Spelling and dates: [for example, US spelling and "March 12"]
 - Words we use: [for example, "clients"]
 - Words we avoid: [list]
-- Always include: [for example, the next step and its date]
+- Include when it applies: [for example, the next step and its date]
 - Never include: [for example, prices or internal project names]
-- Sign-off: [how you end a message]
+- Sign-off, always the last line: [how you end a message]
 ```
 
 ## Show It a Sample
 
 ```text
-Here is a sample written the way I like it. Match its tone, length, and layout. Do not reuse any of its facts, names, or numbers.
+Here is a sample written the way I like it. Match its tone, length, and layout. Do not reuse any of its facts, names, numbers, or small talk.
 
 Sample:
 [Paste a piece you're happy with, with private details removed]

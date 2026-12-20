@@ -35,7 +35,7 @@ Prompts and replies are saved in `harness/results/`, which git ignores.
 
 The script holds no keys and reads none. Claude Code uses your own sign-in.
 
-Claude Code can tell the model your account email. The script masks email addresses in saved replies, but read a reply before you share it, and keep the notes in `cases.json` made up.
+A reply may include the email address you signed in with. The script masks email addresses in saved replies, but read a reply before you share it, and keep the notes in `cases.json` made up.
 
 ## Add Your Own Case
 

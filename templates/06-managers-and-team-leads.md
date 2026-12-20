@@ -5,7 +5,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*, Chapter 6.
 ## Template 1: The Weekly 1-on-1 Prep & Agenda Template
 
 ```text
-Role & Purpose:
+Role & Goal:
 You are helping a team manager prepare a calm, constructive 1-on-1 agenda with a team member.
 
 Rules:
@@ -40,9 +40,12 @@ You are helping a manager break a broad workplace goal into clear, realistic nea
 
 Rules:
 - Use plain, everyday language without management buzzwords.
+- Take facts only from my inputs. You may suggest steps, but don't present a
+  guess as a fact.
 - Distinguish clearly between concrete actions, open decisions, and unknowns.
 - Do not assign owners or dates unless I provide them.
 - Keep the plan practical for a real team with existing daily work.
+- No more than five bullets in each section.
 
 Inputs:
 - Goal or outcome: [State the goal in 1–2 sentences]
@@ -53,7 +56,8 @@ Output Structure:
 1. Plain-Language Goal Summary (1–2 sentences)
 2. Practical First Steps (ordered bullets)
 3. Decisions Needed Before Moving Fast (bulleted questions)
-4. Risks or Friction Points to Watch (short bullets)
+4. Unknowns (facts I haven't given, marked [Needs confirmation])
+5. Risks or Friction Points to Watch (short bullets)
 ```
 
 > **Use it when** a goal is big and fuzzy. **Never paste** budgets or plans your tool isn't approved for. **Test it with** no owners or dates at all, and make sure none appear. **Watch for** a beautifully tidy plan with invented owners.
@@ -93,7 +97,8 @@ Role & Goal:
 You are helping a team lead find blind spots in a planned change before it is announced.
 
 Rules:
-- Work only from the plan and notes below.
+- Take facts about the plan only from what's below. You may raise concerns
+  I haven't listed.
 - Present concerns as questions to check, not as predictions.
 - Do not guess what any individual thinks or feels.
 - Mark anything the plan leaves unanswered as [Needs confirmation].
@@ -111,7 +116,7 @@ Output Structure:
 4. Three Things to Check With a Real Person Before Announcing
 ```
 
-> **Use it when** you're about to announce a change. **Never paste** individual names, or what you think someone's reaction will be. **Test it with** a plan with an obvious hole, such as leave already approved, and check it asks. **Watch for** predictions about how people feel. Reply, "Turn that into a question."
+> **Use it when** you're about to announce a change. **Never paste** individual names, what you think someone's reaction will be, or news about a reorganization or someone's job. **Test it with** a plan with an obvious hole, such as time off that's already approved, and check it asks. **Watch for** predictions about how people feel. Reply, "Turn that into a question."
 
 ## Template 5: Feedback Prep, Facts First
 
@@ -165,7 +170,7 @@ topic that could be an email instead.
 
 > **Use it when** a meeting has more topics than minutes. **Never paste** anything about individual people. **Test it with** far too many topics. **Watch for** 45 minutes squeezed into a 30-minute slot, so add them up yourself.
 
-## Template 7: A New Starter's First Week
+## Template 7: A New Hire's First Week
 
 ```text
 Role & Goal:
@@ -188,10 +193,10 @@ Fixed times:
 Output Structure:
 1. Before Day 1 (what, and who sorts it)
 2. Day by Day (a table with the day, the plan, and who's with them)
-3. Friday Catch-Up (three open questions to ask them)
+3. Friday Check-In (three open questions to ask them)
 ```
 
-> **Use it when** someone's joining, moving teams, or coming back after a long break. **Never paste** their name, home address, or anything from their application. **Test it with** far too much for one week. **Watch for** a made-up "IT induction at 10." **Before Day 1**, check that everyone in the last column knows they're in it.
+> **Use it when** someone's joining, moving teams, or coming back after a long break. **Never paste** their name, home address, or anything from their application. **Test it with** far too much for one week. **Watch for** a made-up "IT orientation at 10." **Before Day 1**, check that everyone in the last column knows they're in it.
 
 ## Template 8: Slides for the Regular Review
 
@@ -221,7 +226,7 @@ For each slide: the title, the bullets, and what to show (a chart, a table,
 a photo, or nothing).
 ```
 
-> **Use it when** the same review comes round again. **Never paste** unpublished figures your tool isn't approved for. **Test it with** one number left out. **Watch for** praise your notes never gave, such as "the new form worked well," when all you said was that you tested it. **Before you present**, match every figure to its record.
+> **Use it when** the same review comes around again. **Never paste** unpublished figures your tool isn't approved for. **Test it with** one number left out. **Watch for** praise your notes never gave, such as "the new form worked well," when all you said was that you tested it. **Before you present**, match every figure to its record.
 
 ## If the Draft Goes Sideways, Try This
 
