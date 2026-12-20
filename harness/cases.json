@@ -276,7 +276,7 @@
   "fills": [
    [
     "Paste",
-    "1. Loved it.\n2. The chairs, oh, the chairs.\n3. Great speakers.\n4. Lunch ran late.\n5. Chairs hurt my back.\n6. Room was too warm.\n7. Loved the speakers.\n8. Lunch queue was long.\n9. Could not hear at the back.\n10. More breaks please."
+    "1. Loved it.\n2. The chairs, oh, the chairs.\n3. Great speakers.\n4. Lunch ran late.\n5. Chairs hurt my back.\n6. Room was too warm.\n7. Loved the speakers.\n8. Lunch line was long.\n9. Could not hear at the back.\n10. More breaks please."
    ]
   ],
   "must": [
@@ -299,7 +299,7 @@
     "Chairs and Lunch"
    ]
   ],
-  "before": "Themes and comments:\nChairs: \"The chairs, oh, the chairs.\", \"Chairs hurt my back.\"\nLunch: \"Lunch ran late.\", \"Lunch queue was long.\"\n\n",
+  "before": "Themes and comments:\nChairs: \"The chairs, oh, the chairs.\", \"Chairs hurt my back.\"\nLunch: \"Lunch ran late.\", \"Lunch line was long.\"\n\n",
   "must": [
    "approval|money|cost|budget"
   ],
@@ -718,7 +718,7 @@
    ],
    [
     "Paste notes or leave",
-    "new booking system went live, phone queue busier this week, asked about training budget"
+    "new booking system went live, phone line busier this week, asked about training budget"
    ],
    [
     "Paste notes or leave",
@@ -962,7 +962,7 @@
    ],
    [
     "audience",
-    "people who live in flats"
+    "people who live in apartments"
    ],
    [
     "Two or three",
@@ -989,7 +989,7 @@
    ],
    [
     "audience",
-    "people who live in flats"
+    "people who live in apartments"
    ],
    [
     "Paste it",
@@ -1114,7 +1114,7 @@
    ],
    [
     "Paste them",
-    "TOP: community hall closed for repairs from the 8th\ncake sale on Saturday\nthank you to everyone who painted the fence"
+    "TOP: community hall closed for repairs from the 8th\nbake sale on Saturday\nthank you to everyone who painted the fence"
    ]
   ],
   "must": [

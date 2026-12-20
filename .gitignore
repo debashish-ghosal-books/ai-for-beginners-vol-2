@@ -1,5 +1,5 @@
-# Companion repositories hold working files only: templates, checklists,
-# scripts, and configurations. The book's text must never be committed here.
+# Companion repositories hold working files only: templates, examples, checklists,
+# printables, scripts, and configurations. The book's text must never be committed here.
 
 # Book files and manuscript formats
 *.pdf
@@ -13,6 +13,10 @@
 *.odt
 *.rtf
 *.typ
+
+# The two exceptions: files made for readers to print or copy from
+!printables/*.pdf
+!word/*.docx
 
 # Manuscript folders, as laid out in the author's vault
 chapters/

@@ -6,7 +6,7 @@
 
 <img src="cover.jpg" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="200" align="right">
 
-Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the fill-in-the-blank templates, follow-up lines, chapter checklists and the 14-day plan. The chapters aren't here.
+Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the book's templates, worked examples, practice cases, checklists and pages to print. The chapters aren't here.
 
 ## About the Book
 
@@ -16,13 +16,31 @@ The book follows *AI for Beginners, Vol. 1: Just Ask Better*. It shows how to tu
 
 <br clear="right">
 
+## Use a Template in Three Steps
+
+1. **Find it.** Look up your job in [Which Template Do I Need?](find-a-template.md)
+2. **Copy it.** Click the copy button on the box, and paste it into your AI chat.
+3. **Fill it in.** Swap each [bracket] for your own details, then send it.
+
+Before you paste, turn names and private details into labels such as [Client A]. Before you send the result to anyone, check it against your notes. The [two pocket cards](templates/00-pocket-cards.md) walk you through both.
+
+**New to GitHub?** Get [the Word file](word/every-template.docx) instead. Open the link, click the download button, and you'll have every template in one document.
+
 ## What's in This Repository
 
-| Folder | What it holds | From the book |
-|---|---|---|
-| [`templates/`](templates/) | Templates and follow-up lines, one file for each chapter, and the 14-day plan | Chapters 1 to 12 |
-| [`checklists/`](checklists/) | The checklist from the end of every chapter | Chapters 1 to 12 |
-| [`harness/`](harness/) | Optional script that runs the templates on made-up notes in Claude Code and checks the replies | Chapters 1 to 11 |
+| Start here | What it holds |
+|---|---|
+| [`find-a-template.md`](find-a-template.md) | A list of jobs, each with a link to the right template |
+| [`templates/`](templates/) | Every template and follow-up line, one file for each chapter, and the 14-day plan |
+| [`examples/`](examples/) | The 24 ready-made templates filled in with made-up notes, each with the kind of reply you want |
+| [`practice/`](practice/detective-cases.md) | Four drafts with mistakes or secrets to find, and [the answers](practice/answers.md) |
+| [`checklists/`](checklists/chapter-checklists.md) | The checklist from the end of every chapter |
+| [`printables/`](printables/) | Pocket cards, label cards, a swap sheet, a two-week scorecard and your certificate |
+| [`word/`](word/) | Every template in one Word file |
+
+If you're happy in a terminal, [`harness/`](harness/) has an optional script that runs the templates in Claude Code and checks the replies. You don't need it to use the book.
+
+<br clear="right">
 
 ## About the Author
 
@@ -36,4 +54,4 @@ Debashish Ghosal is a product leader, technologist and technical author with mor
 
 ## License and Copyright
 
-Copyright © 2026 Debashish Ghosal. All rights reserved. You may copy and adapt the files in the `templates` and `checklists` folders for your own use and inside your own organization. Don't republish or sell them. The full terms are in [LICENSE](LICENSE).
+Copyright © 2026 Debashish Ghosal. All rights reserved. You may copy and adapt the files in every folder except `harness` for your own use and inside your own organization. Don't republish or sell them. The full terms are in [LICENSE](LICENSE).
