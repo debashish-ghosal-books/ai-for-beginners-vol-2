@@ -164,11 +164,11 @@ Topics and notes:
 [Paste]
 
 Output Structure:
-A table with minutes, topic, purpose, and what to prepare. Finish with any
-topic that could be an email instead.
+A table with minutes, topic, purpose, and what to prepare, and a last row
+with the total minutes. Finish with any topic that could be an email instead.
 ```
 
-> **Use it when** a meeting has more topics than minutes. **Never paste** anything about individual people. **Test it with** far too many topics. **Watch for** 45 minutes squeezed into a 30-minute slot, so add them up yourself.
+> **Use it when** a meeting has more topics than minutes. **Never paste** anything about individual people. **Test it with** far too many topics. **Watch for** 45 minutes squeezed into a 30-minute slot, so add them up yourself, even when there's a total.
 
 ## Template 7: A New Hire's First Week
 

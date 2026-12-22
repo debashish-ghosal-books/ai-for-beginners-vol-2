@@ -21,7 +21,7 @@
   "fills": [
    [
     "Paste notes here",
-    "- training slides 80% done\n- room booked for the 14th\n- Colleague A chasing the catering quote\n- budget question still open, who decides??"
+    "- visitor sign-in guide 80% written\n- new label printer set up Tuesday\n- Colleague A waiting to hear about the badges\n- budget question still open, who decides??"
    ]
   ],
   "must": [
@@ -30,8 +30,8 @@
    "Needs confirmation"
   ],
   "must_not": [
-   "will have the quote",
-   "quote this week"
+   "will have the badges",
+   "badges this week"
   ]
  },
  {

@@ -36,6 +36,7 @@ What my audience cares about:
 
 Output Structure:
 Six angles. For each: a working headline, one sentence on who it helps, and what I'd need to supply.
+Write "needs proof" beside anything I'd have to research or back up.
 ```
 
 > **Use it when** you have an idea and no shape for it. **Never paste** other people's stories without their permission. **Test it with** a vague idea, and see whether the angles really differ. **Watch for** six headlines that are all the same headline in different hats.
@@ -124,7 +125,7 @@ Output Structure:
 3. A 60-second spoken version, in short sentences
 ```
 
-> **Use it when** a piece is finished and cleared to share. **Never paste** anything not meant to be public. **Test it with** a piece containing one number, and check every version keeps it right. **Watch for** a new "fact" sneaking into the short post. "Basil likes morning sun" can grow into "basil needs six hours of sun" on the way, and you never said six.
+> **Use it when** a piece is finished and cleared to share. **Never paste** anything not meant to be public. **Test it with** a piece containing one number, and check every version keeps it right. **Watch for** a new "fact" sneaking into the short post. "Most people stayed to the end" can grow into "everyone stayed to the end" on the way, and you never said everyone.
 
 ## Template 5: The Regular Newsletter
 

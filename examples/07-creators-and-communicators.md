@@ -25,13 +25,14 @@ their plants keep dying and they have little space and not much sun
 
 Output Structure:
 Six angles. For each: a working headline, one sentence on who it helps, and what I'd need to supply.
+Write "needs proof" beside anything I'd have to research or back up.
 ```
 
 **The kind of reply you want**
 
 | Working headline | Helps | You'd supply |
 |---|---|---|
-| Three Herbs That Forgive Beginners | first-timers | which ones have worked for you |
+| Three Herbs That Forgive Beginners | first-timers | which ones have worked for you, and why they're easy (needs proof) |
 | Gardening on the Shady Side | people with no sun | a photo and your setup |
 | Every Plant I've Lost, and Why | the discouraged | your honest casualty list |
 | From Pot to Pan | home cooks | two recipes you really make |

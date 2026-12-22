@@ -15,7 +15,7 @@ From *AI for Beginners, Vol. 2: Beyond Prompts*.
 - [ ] **Repeatable trigger.** Do I know the exact situation or schedule when I will use this workflow again?
 - [ ] **Clean input boundary.** Is my raw source material clearly separated from my rules and instructions?
 - [ ] **Explicit "no-guessing" rule.** Did I tell the AI what to do when facts are missing or unclear?
-- [ ] **Defined output shape.** Did I specify sections, bullets, or length so the response is easy to scan?
+- [ ] **Defined output shape.** Did I specify sections, bullets, or length, so the response is easy to scan?
 - [ ] **Planned refinement step.** Do I have a clear way to sharpen tone or focus in one follow-up turn?
 - [ ] **Human sign-off habit.** Did I verify accuracy, tone, and privacy before treating the output as ready?
 

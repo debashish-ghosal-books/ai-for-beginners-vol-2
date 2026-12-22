@@ -33,7 +33,7 @@ Output Structure:
 
 **The kind of reply you want**
 
-> **The Short Version:** The open house is on the 18th. Catering isn't booked while the budget is pending, and signs and a raffle were raised but not decided.
+> **The Short Version:** The open house is on the 18th (month: [Needs confirmation]). Catering isn't booked while the budget is pending, and signs and a raffle were raised but not decided.
 >
 > **Decisions Made:** None recorded.
 >
@@ -109,9 +109,15 @@ Output Structure:
 4. What I Should Verify Before Relying on This
 ```
 
-**What to look for in the reply**
+**The kind of reply you want**
 
-The reply you want says yes, within those hours, with approval, and names which source said what. Expect a question about what time "evening" starts, too, since neither source says. If neither had mentioned evenings, you'd want "The sources don't say" instead of a guess.
+> **Short Answer:** Yes, until 8 p.m. You'll need a manager's approval if it counts as an evening booking.
+>
+> **Key Points:** The room is open from 8 a.m. to 8 p.m. (Source 1). Evening bookings need a manager's approval (Source 2).
+>
+> **Where the Sources Disagree:** They don't.
+>
+> **What I Should Verify Before Relying on This:** What time "evening" starts, because neither source says.
 
 ## Template 4: A Clear Update Without AI Fluff
 
@@ -210,6 +216,17 @@ Output Structure:
 > **Decisions Needed:** None.
 >
 > **The Headline:** We handled 42 requests, up from 37 last month. Two are still open.
+>
+> **What Happened:** We tested a new intake form.
+>
+> **Numbers:**
+
+| | Last month | This month |
+|---|---|---|
+| Requests handled | 37 | 42 |
+| Still open | [Needs confirmation] | 2 |
+
+> **Next Period:** [Needs confirmation]
 
 ## Template 7: The Handover Note
 
@@ -282,9 +299,15 @@ Output Structure:
 
 **The kind of reply you want**
 
+> **What This Is For:** Booking the van and returning it.
+>
 > **Before You Start:** Write down the mileage (where to find it: [Needs confirmation]).
 >
 > **Steps:** 1. Fill in the form (where it's kept: [Needs confirmation]). 2. Give it to reception. 3. Collect the key. 4. Bring the key back (by when: [Needs confirmation]).
+>
+> **How You Know It Worked:** [Needs confirmation]
+>
+> **Who to Ask:** [Needs confirmation]
 
 ## Template 9: The Complaint Reply
 

@@ -204,8 +204,8 @@ Topics and notes:
 new schedule (discuss), parking (inform), signing off the budget (decide)
 
 Output Structure:
-A table with minutes, topic, purpose, and what to prepare. Finish with any
-topic that could be an email instead.
+A table with minutes, topic, purpose, and what to prepare, and a last row
+with the total minutes. Finish with any topic that could be an email instead.
 ```
 
 **The kind of reply you want**
@@ -215,6 +215,7 @@ topic that could be an email instead.
 | 10 | Budget sign-off | Decide (who decides: [Needs confirmation]) | The figures |
 | 15 | New schedule | Discuss | The draft schedule |
 | 5 | Parking | Inform | Nothing |
+| 30 | Total | | |
 
 > **Could be an email:** parking.
 
